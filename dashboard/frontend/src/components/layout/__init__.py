@@ -1,0 +1,1 @@
+# Layout components package for the frontend

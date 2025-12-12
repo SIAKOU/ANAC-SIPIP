@@ -1,0 +1,1025 @@
+2025-12-11 13:59:21,136 - main - INFO - main.py:198 - _print_banner() - Initialisation du VideoSupervisionSystem v2.0.0
+2025-12-11 13:59:21,138 - main - INFO - main.py:203 - _load_configuration() - Chargement de la configuration...
+2025-12-11 13:59:21,140 - config - INFO - config.py:262 - load() - Configuration chargée avec succès
+2025-12-11 13:59:21,141 - main - INFO - main.py:213 - _load_configuration() - Configuration chargée avec succès
+2025-12-11 13:59:21,141 - main - INFO - main.py:215 - _load_configuration() - Environnement: development
+2025-12-11 13:59:21,142 - main - INFO - main.py:216 - _load_configuration() - Caméras configurées: 0
+2025-12-11 14:55:07,342 - main - INFO - main.py:245 - _print_banner() - Initialisation du VideoSupervisionSystem v2.0.0
+2025-12-11 14:55:07,345 - main - INFO - main.py:250 - _load_configuration() - Chargement de la configuration...
+2025-12-11 14:55:07,347 - config - INFO - config.py:291 - load() - Configuration chargée avec succès
+2025-12-11 14:55:07,347 - main - INFO - main.py:260 - _load_configuration() - Configuration chargée avec succès
+2025-12-11 14:55:07,348 - main - INFO - main.py:262 - _load_configuration() - Environnement: development
+2025-12-11 14:55:07,348 - main - INFO - main.py:263 - _load_configuration() - Caméras configurées: 0
+2025-12-11 14:55:07,348 - main - INFO - main.py:542 - start() - Démarrage du système de supervision vidéo...
+2025-12-11 14:55:07,349 - main - INFO - main.py:272 - _initialize_components() - Initialisation des composants...
+2025-12-11 14:55:07,447 - alert_manager - INFO - alert_manager.py:375 - _init_database() - Base de données initialisée: storage\database\alerts.db
+2025-12-11 14:55:07,448 - alert_manager - INFO - alert_manager.py:444 - _load_default_rules() - 5 règles chargées par défaut
+2025-12-11 14:55:07,448 - alert_manager - INFO - alert_manager.py:302 - __init__() - Gestionnaire d'alertes initialisé
+2025-12-11 14:55:07,449 - alert_manager - INFO - alert_manager.py:303 - __init__() -   - Email: désactivé
+2025-12-11 14:55:07,449 - alert_manager - INFO - alert_manager.py:304 - __init__() -   - Webhook: désactivé
+2025-12-11 14:55:07,449 - alert_manager - INFO - alert_manager.py:305 - __init__() -   - Logging: activé
+2025-12-11 14:55:07,450 - camera_manager - INFO - camera_manager.py:719 - __init__() - CameraManager initialisé (max_workers: 4)
+2025-12-11 14:55:08,355 - video_stream_manager - INFO - video_stream.py:1090 - __init__() - Décodeurs disponibles: ['software', 'nvidia', 'cuda']
+2025-12-11 14:55:08,356 - video_stream_manager - INFO - video_stream.py:1091 - __init__() - Décodeur recommandé: nvidia
+2025-12-11 14:55:08,356 - video_stream_manager - INFO - video_stream.py:1096 - __init__() - VideoStreamManager initialisé (max streams: 8)
+2025-12-11 14:55:08,356 - detector.mog2 - INFO - detector.py:590 - _initialize() - Initialisation du détecteur MOG2
+2025-12-11 14:55:08,357 - detector.mog2 - INFO - detector.py:603 - _initialize() - Détecteur MOG2 initialisé
+2025-12-11 14:55:08,358 - main - ERROR - main.py:351 - _initialize_components() - Erreur lors de l'initialisation: MetricsCollector.__init__() got an unexpected keyword argument 'retention_hours'
+2025-12-11 14:55:08,359 - main - ERROR - main.py:352 - _initialize_components() - Traceback (most recent call last):
+  File "S:\ANAC\core\main.py", line 313, in _initialize_components
+    self.detection_engine = DetectionEngine(
+                            ^^^^^^^^^^^^^^^^
+  File "S:\ANAC\detection\detector.py", line 967, in __init__
+    self.metrics_collector = MetricsCollector(retention_hours=24)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MetricsCollector.__init__() got an unexpected keyword argument 'retention_hours'
+
+2025-12-11 14:55:08,359 - main - ERROR - main.py:573 - start() - Erreur critique lors du démarrage: MetricsCollector.__init__() got an unexpected keyword argument 'retention_hours'
+2025-12-11 14:55:08,360 - main - ERROR - main.py:574 - start() - Traceback (most recent call last):
+  File "S:\ANAC\core\main.py", line 549, in start
+    self._initialize_components()
+  File "S:\ANAC\core\main.py", line 313, in _initialize_components
+    self.detection_engine = DetectionEngine(
+                            ^^^^^^^^^^^^^^^^
+  File "S:\ANAC\detection\detector.py", line 967, in __init__
+    self.metrics_collector = MetricsCollector(retention_hours=24)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MetricsCollector.__init__() got an unexpected keyword argument 'retention_hours'
+
+2025-12-11 14:55:08,361 - main - INFO - main.py:580 - stop() - Arrêt du système en cours...
+2025-12-11 14:55:08,361 - video_stream_manager - INFO - video_stream.py:1375 - shutdown() - Arrêt du VideoStreamManager...
+2025-12-11 14:55:08,362 - video_stream_manager - INFO - video_stream.py:1271 - stop_monitoring() - Monitoring arrêté
+2025-12-11 14:55:08,362 - video_stream_manager - INFO - video_stream.py:1382 - shutdown() - VideoStreamManager arrêté
+2025-12-11 14:55:08,363 - main - INFO - main.py:606 - stop() - Gestionnaire de flux arrêté
+2025-12-11 14:55:08,363 - camera_manager - INFO - camera_manager.py:1068 - shutdown() - Arrêt du CameraManager...
+2025-12-11 14:55:08,364 - camera_manager - INFO - camera_manager.py:936 - stop_monitoring() - Monitoring arrêté
+2025-12-11 14:55:18,498 - camera_manager - INFO - camera_manager.py:1083 - shutdown() - CameraManager arrêté
+2025-12-11 14:55:18,499 - main - INFO - main.py:611 - stop() - Gestionnaire de caméras arrêté
+2025-12-11 14:55:18,501 - alert_manager - INFO - alert_manager.py:485 - stop() - Gestionnaire d'alertes arrêté
+2025-12-11 14:55:18,501 - main - INFO - main.py:616 - stop() - Gestionnaire d'alertes arrêté
+2025-12-11 14:55:18,502 - health_checker - INFO - main.py:142 - stop() - Health checker stopped
+2025-12-11 14:55:18,502 - main - ERROR - main.py:645 - stop() - Erreur lors de l'arrêt: 'SystemMonitor' object has no attribute 'stop'
+2025-12-11 14:56:15,262 - main - INFO - main.py:245 - _print_banner() - Initialisation du VideoSupervisionSystem v2.0.0
+2025-12-11 14:56:15,263 - main - INFO - main.py:250 - _load_configuration() - Chargement de la configuration...
+2025-12-11 14:56:15,264 - config - INFO - config.py:291 - load() - Configuration chargée avec succès
+2025-12-11 14:56:15,265 - main - INFO - main.py:260 - _load_configuration() - Configuration chargée avec succès
+2025-12-11 14:56:15,266 - main - INFO - main.py:262 - _load_configuration() - Environnement: development
+2025-12-11 14:56:15,266 - main - INFO - main.py:263 - _load_configuration() - Caméras configurées: 0
+2025-12-11 14:56:15,266 - main - INFO - main.py:542 - start() - Démarrage du système de supervision vidéo...
+2025-12-11 14:56:15,267 - main - INFO - main.py:272 - _initialize_components() - Initialisation des composants...
+2025-12-11 14:56:15,273 - alert_manager - INFO - alert_manager.py:375 - _init_database() - Base de données initialisée: storage\database\alerts.db
+2025-12-11 14:56:15,274 - alert_manager - INFO - alert_manager.py:444 - _load_default_rules() - 5 règles chargées par défaut
+2025-12-11 14:56:15,274 - alert_manager - INFO - alert_manager.py:302 - __init__() - Gestionnaire d'alertes initialisé
+2025-12-11 14:56:15,275 - alert_manager - INFO - alert_manager.py:303 - __init__() -   - Email: désactivé
+2025-12-11 14:56:15,276 - alert_manager - INFO - alert_manager.py:304 - __init__() -   - Webhook: désactivé
+2025-12-11 14:56:15,276 - alert_manager - INFO - alert_manager.py:305 - __init__() -   - Logging: activé
+2025-12-11 14:56:15,277 - camera_manager - INFO - camera_manager.py:719 - __init__() - CameraManager initialisé (max_workers: 4)
+2025-12-11 14:56:16,279 - video_stream_manager - INFO - video_stream.py:1090 - __init__() - Décodeurs disponibles: ['software', 'nvidia', 'cuda']
+2025-12-11 14:56:16,280 - video_stream_manager - INFO - video_stream.py:1091 - __init__() - Décodeur recommandé: nvidia
+2025-12-11 14:56:16,280 - video_stream_manager - INFO - video_stream.py:1096 - __init__() - VideoStreamManager initialisé (max streams: 8)
+2025-12-11 14:56:16,281 - detector.mog2 - INFO - detector.py:590 - _initialize() - Initialisation du détecteur MOG2
+2025-12-11 14:56:16,281 - detector.mog2 - INFO - detector.py:603 - _initialize() - Détecteur MOG2 initialisé
+2025-12-11 14:56:16,282 - detection_engine - INFO - detector.py:986 - __init__() - Moteur de détection initialisé avec mog2
+2025-12-11 14:56:16,282 - detection_engine - INFO - detector.py:987 - __init__() - Classes cibles: [0]
+2025-12-11 14:56:16,282 - detection_engine - INFO - detector.py:988 - __init__() - GPU: désactivé
+2025-12-11 14:56:16,283 - detection_engine - INFO - detector.py:989 - __init__() - Tracking: désactivé
+2025-12-11 14:56:16,284 - main - ERROR - main.py:351 - _initialize_components() - Erreur lors de l'initialisation: ParkingSupervisor.__init__() got an unexpected keyword argument 'detection_engine'
+2025-12-11 14:56:16,284 - main - ERROR - main.py:352 - _initialize_components() - Traceback (most recent call last):
+  File "S:\ANAC\core\main.py", line 326, in _initialize_components
+    self.parking_supervisor = ParkingSupervisor(
+                              ^^^^^^^^^^^^^^^^^^
+TypeError: ParkingSupervisor.__init__() got an unexpected keyword argument 'detection_engine'
+
+2025-12-11 14:56:16,288 - main - ERROR - main.py:573 - start() - Erreur critique lors du démarrage: ParkingSupervisor.__init__() got an unexpected keyword argument 'detection_engine'
+2025-12-11 14:56:16,290 - main - ERROR - main.py:574 - start() - Traceback (most recent call last):
+  File "S:\ANAC\core\main.py", line 549, in start
+    self._initialize_components()
+  File "S:\ANAC\core\main.py", line 326, in _initialize_components
+    self.parking_supervisor = ParkingSupervisor(
+                              ^^^^^^^^^^^^^^^^^^
+TypeError: ParkingSupervisor.__init__() got an unexpected keyword argument 'detection_engine'
+
+2025-12-11 14:56:16,290 - main - INFO - main.py:580 - stop() - Arrêt du système en cours...
+2025-12-11 14:56:16,291 - detection_engine - INFO - detector.py:1027 - stop() - Moteur de détection arrêté
+2025-12-11 14:56:16,292 - main - INFO - main.py:601 - stop() - Moteur de détection arrêté
+2025-12-11 14:56:16,293 - video_stream_manager - INFO - video_stream.py:1375 - shutdown() - Arrêt du VideoStreamManager...
+2025-12-11 14:56:16,293 - video_stream_manager - INFO - video_stream.py:1271 - stop_monitoring() - Monitoring arrêté
+2025-12-11 14:56:16,294 - video_stream_manager - INFO - video_stream.py:1382 - shutdown() - VideoStreamManager arrêté
+2025-12-11 14:56:16,294 - main - INFO - main.py:606 - stop() - Gestionnaire de flux arrêté
+2025-12-11 14:56:16,295 - camera_manager - INFO - camera_manager.py:1068 - shutdown() - Arrêt du CameraManager...
+2025-12-11 14:56:16,296 - camera_manager - INFO - camera_manager.py:936 - stop_monitoring() - Monitoring arrêté
+2025-12-11 14:56:26,340 - camera_manager - INFO - camera_manager.py:1083 - shutdown() - CameraManager arrêté
+2025-12-11 14:56:26,340 - main - INFO - main.py:611 - stop() - Gestionnaire de caméras arrêté
+2025-12-11 14:56:26,342 - alert_manager - INFO - alert_manager.py:485 - stop() - Gestionnaire d'alertes arrêté
+2025-12-11 14:56:26,343 - main - INFO - main.py:616 - stop() - Gestionnaire d'alertes arrêté
+2025-12-11 14:56:26,343 - health_checker - INFO - main.py:142 - stop() - Health checker stopped
+2025-12-11 14:56:26,343 - main - ERROR - main.py:645 - stop() - Erreur lors de l'arrêt: 'SystemMonitor' object has no attribute 'stop'
+2025-12-11 14:57:46,562 - main - INFO - main.py:245 - _print_banner() - Initialisation du VideoSupervisionSystem v2.0.0
+2025-12-11 14:57:46,563 - main - INFO - main.py:250 - _load_configuration() - Chargement de la configuration...
+2025-12-11 14:57:46,565 - config - INFO - config.py:291 - load() - Configuration chargée avec succès
+2025-12-11 14:57:46,566 - main - INFO - main.py:260 - _load_configuration() - Configuration chargée avec succès
+2025-12-11 14:57:46,566 - main - INFO - main.py:262 - _load_configuration() - Environnement: development
+2025-12-11 14:57:46,567 - main - INFO - main.py:263 - _load_configuration() - Caméras configurées: 0
+2025-12-11 14:57:46,567 - main - INFO - main.py:541 - start() - Démarrage du système de supervision vidéo...
+2025-12-11 14:57:46,568 - main - INFO - main.py:272 - _initialize_components() - Initialisation des composants...
+2025-12-11 14:57:46,571 - alert_manager - INFO - alert_manager.py:375 - _init_database() - Base de données initialisée: storage\database\alerts.db
+2025-12-11 14:57:46,571 - alert_manager - INFO - alert_manager.py:444 - _load_default_rules() - 5 règles chargées par défaut
+2025-12-11 14:57:46,572 - alert_manager - INFO - alert_manager.py:302 - __init__() - Gestionnaire d'alertes initialisé
+2025-12-11 14:57:46,572 - alert_manager - INFO - alert_manager.py:303 - __init__() -   - Email: désactivé
+2025-12-11 14:57:46,572 - alert_manager - INFO - alert_manager.py:304 - __init__() -   - Webhook: désactivé
+2025-12-11 14:57:46,573 - alert_manager - INFO - alert_manager.py:305 - __init__() -   - Logging: activé
+2025-12-11 14:57:46,574 - camera_manager - INFO - camera_manager.py:719 - __init__() - CameraManager initialisé (max_workers: 4)
+2025-12-11 14:57:47,500 - video_stream_manager - INFO - video_stream.py:1090 - __init__() - Décodeurs disponibles: ['software', 'nvidia', 'cuda']
+2025-12-11 14:57:47,500 - video_stream_manager - INFO - video_stream.py:1091 - __init__() - Décodeur recommandé: nvidia
+2025-12-11 14:57:47,501 - video_stream_manager - INFO - video_stream.py:1096 - __init__() - VideoStreamManager initialisé (max streams: 8)
+2025-12-11 14:57:47,501 - detector.mog2 - INFO - detector.py:590 - _initialize() - Initialisation du détecteur MOG2
+2025-12-11 14:57:47,502 - detector.mog2 - INFO - detector.py:603 - _initialize() - Détecteur MOG2 initialisé
+2025-12-11 14:57:47,502 - detection_engine - INFO - detector.py:986 - __init__() - Moteur de détection initialisé avec mog2
+2025-12-11 14:57:47,503 - detection_engine - INFO - detector.py:987 - __init__() - Classes cibles: [0]
+2025-12-11 14:57:47,503 - detection_engine - INFO - detector.py:988 - __init__() - GPU: désactivé
+2025-12-11 14:57:47,504 - detection_engine - INFO - detector.py:989 - __init__() - Tracking: désactivé
+2025-12-11 14:57:47,504 - main - ERROR - main.py:350 - _initialize_components() - Erreur lors de l'initialisation: 'ParkingConfig' object has no attribute 'validate'
+2025-12-11 14:57:47,507 - main - ERROR - main.py:351 - _initialize_components() - Traceback (most recent call last):
+  File "S:\ANAC\core\main.py", line 326, in _initialize_components
+    self.parking_supervisor = ParkingSupervisor(
+                              ^^^^^^^^^^^^^^^^^^
+  File "S:\ANAC\parking\parking_supervisor.py", line 607, in __init__
+    errors = config.validate()
+             ^^^^^^^^^^^^^^^
+AttributeError: 'ParkingConfig' object has no attribute 'validate'
+
+2025-12-11 14:57:47,507 - main - ERROR - main.py:572 - start() - Erreur critique lors du démarrage: 'ParkingConfig' object has no attribute 'validate'
+2025-12-11 14:57:47,509 - main - ERROR - main.py:573 - start() - Traceback (most recent call last):
+  File "S:\ANAC\core\main.py", line 548, in start
+    self._initialize_components()
+  File "S:\ANAC\core\main.py", line 326, in _initialize_components
+    self.parking_supervisor = ParkingSupervisor(
+                              ^^^^^^^^^^^^^^^^^^
+  File "S:\ANAC\parking\parking_supervisor.py", line 607, in __init__
+    errors = config.validate()
+             ^^^^^^^^^^^^^^^
+AttributeError: 'ParkingConfig' object has no attribute 'validate'
+
+2025-12-11 14:57:47,510 - main - INFO - main.py:579 - stop() - Arrêt du système en cours...
+2025-12-11 14:57:47,510 - detection_engine - INFO - detector.py:1027 - stop() - Moteur de détection arrêté
+2025-12-11 14:57:47,510 - main - INFO - main.py:600 - stop() - Moteur de détection arrêté
+2025-12-11 14:57:47,511 - video_stream_manager - INFO - video_stream.py:1375 - shutdown() - Arrêt du VideoStreamManager...
+2025-12-11 14:57:47,511 - video_stream_manager - INFO - video_stream.py:1271 - stop_monitoring() - Monitoring arrêté
+2025-12-11 14:57:47,511 - video_stream_manager - INFO - video_stream.py:1382 - shutdown() - VideoStreamManager arrêté
+2025-12-11 14:57:47,512 - main - INFO - main.py:605 - stop() - Gestionnaire de flux arrêté
+2025-12-11 14:57:47,512 - camera_manager - INFO - camera_manager.py:1068 - shutdown() - Arrêt du CameraManager...
+2025-12-11 14:57:47,513 - camera_manager - INFO - camera_manager.py:936 - stop_monitoring() - Monitoring arrêté
+2025-12-11 14:57:57,626 - camera_manager - INFO - camera_manager.py:1083 - shutdown() - CameraManager arrêté
+2025-12-11 14:57:57,626 - main - INFO - main.py:610 - stop() - Gestionnaire de caméras arrêté
+2025-12-11 14:57:57,628 - alert_manager - INFO - alert_manager.py:485 - stop() - Gestionnaire d'alertes arrêté
+2025-12-11 14:57:57,629 - main - INFO - main.py:615 - stop() - Gestionnaire d'alertes arrêté
+2025-12-11 14:57:57,629 - health_checker - INFO - main.py:142 - stop() - Health checker stopped
+2025-12-11 14:57:57,629 - main - ERROR - main.py:644 - stop() - Erreur lors de l'arrêt: 'SystemMonitor' object has no attribute 'stop'
+2025-12-11 14:58:32,558 - main - INFO - main.py:245 - _print_banner() - Initialisation du VideoSupervisionSystem v2.0.0
+2025-12-11 14:58:32,559 - main - INFO - main.py:250 - _load_configuration() - Chargement de la configuration...
+2025-12-11 14:58:32,561 - config - INFO - config.py:309 - load() - Configuration chargée avec succès
+2025-12-11 14:58:32,561 - main - INFO - main.py:260 - _load_configuration() - Configuration chargée avec succès
+2025-12-11 14:58:32,561 - main - INFO - main.py:262 - _load_configuration() - Environnement: development
+2025-12-11 14:58:32,562 - main - INFO - main.py:263 - _load_configuration() - Caméras configurées: 0
+2025-12-11 14:58:32,562 - main - INFO - main.py:541 - start() - Démarrage du système de supervision vidéo...
+2025-12-11 14:58:32,564 - main - INFO - main.py:272 - _initialize_components() - Initialisation des composants...
+2025-12-11 14:58:32,567 - alert_manager - INFO - alert_manager.py:375 - _init_database() - Base de données initialisée: storage\database\alerts.db
+2025-12-11 14:58:32,567 - alert_manager - INFO - alert_manager.py:444 - _load_default_rules() - 5 règles chargées par défaut
+2025-12-11 14:58:32,567 - alert_manager - INFO - alert_manager.py:302 - __init__() - Gestionnaire d'alertes initialisé
+2025-12-11 14:58:32,568 - alert_manager - INFO - alert_manager.py:303 - __init__() -   - Email: désactivé
+2025-12-11 14:58:32,568 - alert_manager - INFO - alert_manager.py:304 - __init__() -   - Webhook: désactivé
+2025-12-11 14:58:32,568 - alert_manager - INFO - alert_manager.py:305 - __init__() -   - Logging: activé
+2025-12-11 14:58:32,569 - camera_manager - INFO - camera_manager.py:719 - __init__() - CameraManager initialisé (max_workers: 4)
+2025-12-11 14:58:33,510 - video_stream_manager - INFO - video_stream.py:1090 - __init__() - Décodeurs disponibles: ['software', 'nvidia', 'cuda']
+2025-12-11 14:58:33,510 - video_stream_manager - INFO - video_stream.py:1091 - __init__() - Décodeur recommandé: nvidia
+2025-12-11 14:58:33,511 - video_stream_manager - INFO - video_stream.py:1096 - __init__() - VideoStreamManager initialisé (max streams: 8)
+2025-12-11 14:58:33,511 - detector.mog2 - INFO - detector.py:590 - _initialize() - Initialisation du détecteur MOG2
+2025-12-11 14:58:33,512 - detector.mog2 - INFO - detector.py:603 - _initialize() - Détecteur MOG2 initialisé
+2025-12-11 14:58:33,513 - detection_engine - INFO - detector.py:986 - __init__() - Moteur de détection initialisé avec mog2
+2025-12-11 14:58:33,513 - detection_engine - INFO - detector.py:987 - __init__() - Classes cibles: [0]
+2025-12-11 14:58:33,514 - detection_engine - INFO - detector.py:988 - __init__() - GPU: désactivé
+2025-12-11 14:58:33,514 - detection_engine - INFO - detector.py:989 - __init__() - Tracking: désactivé
+2025-12-11 14:58:33,515 - license_plate_recognizer - INFO - parking_supervisor.py:377 - __init__() - Reconnaissance de plaques initialisée (mode simulation)
+2025-12-11 14:58:33,515 - main - ERROR - main.py:350 - _initialize_components() - Erreur lors de l'initialisation: 'ParkingConfig' object has no attribute 'base_hourly_rate'
+2025-12-11 14:58:33,518 - main - ERROR - main.py:351 - _initialize_components() - Traceback (most recent call last):
+  File "S:\ANAC\core\main.py", line 326, in _initialize_components
+    self.parking_supervisor = ParkingSupervisor(
+                              ^^^^^^^^^^^^^^^^^^
+  File "S:\ANAC\parking\parking_supervisor.py", line 619, in __init__
+    base_rate=config.base_hourly_rate,
+              ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ParkingConfig' object has no attribute 'base_hourly_rate'
+
+2025-12-11 14:58:33,519 - main - ERROR - main.py:572 - start() - Erreur critique lors du démarrage: 'ParkingConfig' object has no attribute 'base_hourly_rate'
+2025-12-11 14:58:33,520 - main - ERROR - main.py:573 - start() - Traceback (most recent call last):
+  File "S:\ANAC\core\main.py", line 548, in start
+    self._initialize_components()
+  File "S:\ANAC\core\main.py", line 326, in _initialize_components
+    self.parking_supervisor = ParkingSupervisor(
+                              ^^^^^^^^^^^^^^^^^^
+  File "S:\ANAC\parking\parking_supervisor.py", line 619, in __init__
+    base_rate=config.base_hourly_rate,
+              ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ParkingConfig' object has no attribute 'base_hourly_rate'
+
+2025-12-11 14:58:33,521 - main - INFO - main.py:579 - stop() - Arrêt du système en cours...
+2025-12-11 14:58:33,521 - detection_engine - INFO - detector.py:1027 - stop() - Moteur de détection arrêté
+2025-12-11 14:58:33,522 - main - INFO - main.py:600 - stop() - Moteur de détection arrêté
+2025-12-11 14:58:33,522 - video_stream_manager - INFO - video_stream.py:1375 - shutdown() - Arrêt du VideoStreamManager...
+2025-12-11 14:58:33,523 - video_stream_manager - INFO - video_stream.py:1271 - stop_monitoring() - Monitoring arrêté
+2025-12-11 14:58:33,523 - video_stream_manager - INFO - video_stream.py:1382 - shutdown() - VideoStreamManager arrêté
+2025-12-11 14:58:33,523 - main - INFO - main.py:605 - stop() - Gestionnaire de flux arrêté
+2025-12-11 14:58:33,524 - camera_manager - INFO - camera_manager.py:1068 - shutdown() - Arrêt du CameraManager...
+2025-12-11 14:58:33,525 - camera_manager - INFO - camera_manager.py:936 - stop_monitoring() - Monitoring arrêté
+2025-12-11 14:58:43,620 - camera_manager - INFO - camera_manager.py:1083 - shutdown() - CameraManager arrêté
+2025-12-11 14:58:43,620 - main - INFO - main.py:610 - stop() - Gestionnaire de caméras arrêté
+2025-12-11 14:58:43,622 - alert_manager - INFO - alert_manager.py:485 - stop() - Gestionnaire d'alertes arrêté
+2025-12-11 14:58:43,622 - main - INFO - main.py:615 - stop() - Gestionnaire d'alertes arrêté
+2025-12-11 14:58:43,623 - health_checker - INFO - main.py:142 - stop() - Health checker stopped
+2025-12-11 14:58:43,623 - main - ERROR - main.py:644 - stop() - Erreur lors de l'arrêt: 'SystemMonitor' object has no attribute 'stop'
+2025-12-11 14:59:30,010 - main - INFO - main.py:245 - _print_banner() - Initialisation du VideoSupervisionSystem v2.0.0
+2025-12-11 14:59:30,010 - main - INFO - main.py:250 - _load_configuration() - Chargement de la configuration...
+2025-12-11 14:59:30,012 - config - INFO - config.py:383 - load() - Configuration chargée avec succès
+2025-12-11 14:59:30,013 - main - INFO - main.py:260 - _load_configuration() - Configuration chargée avec succès
+2025-12-11 14:59:30,013 - main - INFO - main.py:262 - _load_configuration() - Environnement: development
+2025-12-11 14:59:30,014 - main - INFO - main.py:263 - _load_configuration() - Caméras configurées: 0
+2025-12-11 14:59:30,014 - main - INFO - main.py:541 - start() - Démarrage du système de supervision vidéo...
+2025-12-11 14:59:30,015 - main - INFO - main.py:272 - _initialize_components() - Initialisation des composants...
+2025-12-11 14:59:30,018 - alert_manager - INFO - alert_manager.py:375 - _init_database() - Base de données initialisée: storage\database\alerts.db
+2025-12-11 14:59:30,019 - alert_manager - INFO - alert_manager.py:444 - _load_default_rules() - 5 règles chargées par défaut
+2025-12-11 14:59:30,019 - alert_manager - INFO - alert_manager.py:302 - __init__() - Gestionnaire d'alertes initialisé
+2025-12-11 14:59:30,019 - alert_manager - INFO - alert_manager.py:303 - __init__() -   - Email: désactivé
+2025-12-11 14:59:30,020 - alert_manager - INFO - alert_manager.py:304 - __init__() -   - Webhook: désactivé
+2025-12-11 14:59:30,020 - alert_manager - INFO - alert_manager.py:305 - __init__() -   - Logging: activé
+2025-12-11 14:59:30,021 - camera_manager - INFO - camera_manager.py:719 - __init__() - CameraManager initialisé (max_workers: 4)
+2025-12-11 14:59:30,967 - video_stream_manager - INFO - video_stream.py:1090 - __init__() - Décodeurs disponibles: ['software', 'nvidia', 'cuda']
+2025-12-11 14:59:30,968 - video_stream_manager - INFO - video_stream.py:1091 - __init__() - Décodeur recommandé: nvidia
+2025-12-11 14:59:30,968 - video_stream_manager - INFO - video_stream.py:1096 - __init__() - VideoStreamManager initialisé (max streams: 8)
+2025-12-11 14:59:30,969 - detector.mog2 - INFO - detector.py:590 - _initialize() - Initialisation du détecteur MOG2
+2025-12-11 14:59:30,969 - detector.mog2 - INFO - detector.py:603 - _initialize() - Détecteur MOG2 initialisé
+2025-12-11 14:59:30,970 - detection_engine - INFO - detector.py:986 - __init__() - Moteur de détection initialisé avec mog2
+2025-12-11 14:59:30,970 - detection_engine - INFO - detector.py:987 - __init__() - Classes cibles: [0]
+2025-12-11 14:59:30,970 - detection_engine - INFO - detector.py:988 - __init__() - GPU: désactivé
+2025-12-11 14:59:30,971 - detection_engine - INFO - detector.py:989 - __init__() - Tracking: désactivé
+2025-12-11 14:59:30,971 - license_plate_recognizer - INFO - parking_supervisor.py:377 - __init__() - Reconnaissance de plaques initialisée (mode simulation)
+2025-12-11 14:59:30,972 - main - ERROR - main.py:350 - _initialize_components() - Erreur lors de l'initialisation: MetricsCollector.__init__() got an unexpected keyword argument 'retention_hours'
+2025-12-11 14:59:30,976 - main - ERROR - main.py:351 - _initialize_components() - Traceback (most recent call last):
+  File "S:\ANAC\core\main.py", line 326, in _initialize_components
+    self.parking_supervisor = ParkingSupervisor(
+                              ^^^^^^^^^^^^^^^^^^
+  File "S:\ANAC\parking\parking_supervisor.py", line 633, in __init__
+    self.metrics_collector = MetricsCollector(retention_hours=24)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MetricsCollector.__init__() got an unexpected keyword argument 'retention_hours'
+
+2025-12-11 14:59:30,977 - main - ERROR - main.py:572 - start() - Erreur critique lors du démarrage: MetricsCollector.__init__() got an unexpected keyword argument 'retention_hours'
+2025-12-11 14:59:30,978 - main - ERROR - main.py:573 - start() - Traceback (most recent call last):
+  File "S:\ANAC\core\main.py", line 548, in start
+    self._initialize_components()
+  File "S:\ANAC\core\main.py", line 326, in _initialize_components
+    self.parking_supervisor = ParkingSupervisor(
+                              ^^^^^^^^^^^^^^^^^^
+  File "S:\ANAC\parking\parking_supervisor.py", line 633, in __init__
+    self.metrics_collector = MetricsCollector(retention_hours=24)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: MetricsCollector.__init__() got an unexpected keyword argument 'retention_hours'
+
+2025-12-11 14:59:30,978 - main - INFO - main.py:579 - stop() - Arrêt du système en cours...
+2025-12-11 14:59:30,979 - detection_engine - INFO - detector.py:1027 - stop() - Moteur de détection arrêté
+2025-12-11 14:59:30,979 - main - INFO - main.py:600 - stop() - Moteur de détection arrêté
+2025-12-11 14:59:30,979 - video_stream_manager - INFO - video_stream.py:1375 - shutdown() - Arrêt du VideoStreamManager...
+2025-12-11 14:59:30,981 - video_stream_manager - INFO - video_stream.py:1271 - stop_monitoring() - Monitoring arrêté
+2025-12-11 14:59:30,981 - video_stream_manager - INFO - video_stream.py:1382 - shutdown() - VideoStreamManager arrêté
+2025-12-11 14:59:30,981 - main - INFO - main.py:605 - stop() - Gestionnaire de flux arrêté
+2025-12-11 14:59:30,981 - camera_manager - INFO - camera_manager.py:1068 - shutdown() - Arrêt du CameraManager...
+2025-12-11 14:59:30,982 - camera_manager - INFO - camera_manager.py:936 - stop_monitoring() - Monitoring arrêté
+2025-12-11 14:59:41,069 - camera_manager - INFO - camera_manager.py:1083 - shutdown() - CameraManager arrêté
+2025-12-11 14:59:41,069 - main - INFO - main.py:610 - stop() - Gestionnaire de caméras arrêté
+2025-12-11 14:59:41,071 - alert_manager - INFO - alert_manager.py:485 - stop() - Gestionnaire d'alertes arrêté
+2025-12-11 14:59:41,072 - main - INFO - main.py:615 - stop() - Gestionnaire d'alertes arrêté
+2025-12-11 14:59:41,072 - health_checker - INFO - main.py:142 - stop() - Health checker stopped
+2025-12-11 14:59:41,072 - main - ERROR - main.py:644 - stop() - Erreur lors de l'arrêt: 'SystemMonitor' object has no attribute 'stop'
+2025-12-11 15:00:17,723 - main - INFO - main.py:245 - _print_banner() - Initialisation du VideoSupervisionSystem v2.0.0
+2025-12-11 15:00:17,723 - main - INFO - main.py:250 - _load_configuration() - Chargement de la configuration...
+2025-12-11 15:00:17,725 - config - INFO - config.py:383 - load() - Configuration chargée avec succès
+2025-12-11 15:00:17,726 - main - INFO - main.py:260 - _load_configuration() - Configuration chargée avec succès
+2025-12-11 15:00:17,726 - main - INFO - main.py:262 - _load_configuration() - Environnement: development
+2025-12-11 15:00:17,727 - main - INFO - main.py:263 - _load_configuration() - Caméras configurées: 0
+2025-12-11 15:00:17,727 - main - INFO - main.py:541 - start() - Démarrage du système de supervision vidéo...
+2025-12-11 15:00:17,727 - main - INFO - main.py:272 - _initialize_components() - Initialisation des composants...
+2025-12-11 15:00:17,731 - alert_manager - INFO - alert_manager.py:375 - _init_database() - Base de données initialisée: storage\database\alerts.db
+2025-12-11 15:00:17,731 - alert_manager - INFO - alert_manager.py:444 - _load_default_rules() - 5 règles chargées par défaut
+2025-12-11 15:00:17,732 - alert_manager - INFO - alert_manager.py:302 - __init__() - Gestionnaire d'alertes initialisé
+2025-12-11 15:00:17,732 - alert_manager - INFO - alert_manager.py:303 - __init__() -   - Email: désactivé
+2025-12-11 15:00:17,733 - alert_manager - INFO - alert_manager.py:304 - __init__() -   - Webhook: désactivé
+2025-12-11 15:00:17,733 - alert_manager - INFO - alert_manager.py:305 - __init__() -   - Logging: activé
+2025-12-11 15:00:17,734 - camera_manager - INFO - camera_manager.py:719 - __init__() - CameraManager initialisé (max_workers: 4)
+2025-12-11 15:00:18,660 - video_stream_manager - INFO - video_stream.py:1090 - __init__() - Décodeurs disponibles: ['software', 'nvidia', 'cuda']
+2025-12-11 15:00:18,661 - video_stream_manager - INFO - video_stream.py:1091 - __init__() - Décodeur recommandé: nvidia
+2025-12-11 15:00:18,661 - video_stream_manager - INFO - video_stream.py:1096 - __init__() - VideoStreamManager initialisé (max streams: 8)
+2025-12-11 15:00:18,662 - detector.mog2 - INFO - detector.py:590 - _initialize() - Initialisation du détecteur MOG2
+2025-12-11 15:00:18,662 - detector.mog2 - INFO - detector.py:603 - _initialize() - Détecteur MOG2 initialisé
+2025-12-11 15:00:18,663 - detection_engine - INFO - detector.py:986 - __init__() - Moteur de détection initialisé avec mog2
+2025-12-11 15:00:18,663 - detection_engine - INFO - detector.py:987 - __init__() - Classes cibles: [0]
+2025-12-11 15:00:18,664 - detection_engine - INFO - detector.py:988 - __init__() - GPU: désactivé
+2025-12-11 15:00:18,664 - detection_engine - INFO - detector.py:989 - __init__() - Tracking: désactivé
+2025-12-11 15:00:18,665 - license_plate_recognizer - INFO - parking_supervisor.py:377 - __init__() - Reconnaissance de plaques initialisée (mode simulation)
+2025-12-11 15:00:18,666 - parking_supervisor - INFO - parking_supervisor.py:661 - _initialize_components() - Initialisation du moteur de détection...
+2025-12-11 15:00:18,666 - parking_supervisor - ERROR - parking_supervisor.py:681 - _initialize_components() - Erreur initialisation composants: 'dict' object has no attribute 'validate'
+2025-12-11 15:00:18,667 - main - ERROR - main.py:350 - _initialize_components() - Erreur lors de l'initialisation: 'dict' object has no attribute 'validate'
+2025-12-11 15:00:18,670 - main - ERROR - main.py:351 - _initialize_components() - Traceback (most recent call last):
+  File "S:\ANAC\core\main.py", line 326, in _initialize_components
+    self.parking_supervisor = ParkingSupervisor(
+                              ^^^^^^^^^^^^^^^^^^
+  File "S:\ANAC\parking\parking_supervisor.py", line 644, in __init__
+    self._initialize_components()
+  File "S:\ANAC\parking\parking_supervisor.py", line 662, in _initialize_components
+    self.detection_engine = DetectionEngine(
+                            ^^^^^^^^^^^^^^^^
+  File "S:\ANAC\detection\detector.py", line 947, in __init__
+    errors = config.validate()
+             ^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'validate'
+
+2025-12-11 15:00:18,672 - main - ERROR - main.py:572 - start() - Erreur critique lors du démarrage: 'dict' object has no attribute 'validate'
+2025-12-11 15:00:18,674 - main - ERROR - main.py:573 - start() - Traceback (most recent call last):
+  File "S:\ANAC\core\main.py", line 548, in start
+    self._initialize_components()
+  File "S:\ANAC\core\main.py", line 326, in _initialize_components
+    self.parking_supervisor = ParkingSupervisor(
+                              ^^^^^^^^^^^^^^^^^^
+  File "S:\ANAC\parking\parking_supervisor.py", line 644, in __init__
+    self._initialize_components()
+  File "S:\ANAC\parking\parking_supervisor.py", line 662, in _initialize_components
+    self.detection_engine = DetectionEngine(
+                            ^^^^^^^^^^^^^^^^
+  File "S:\ANAC\detection\detector.py", line 947, in __init__
+    errors = config.validate()
+             ^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'validate'
+
+2025-12-11 15:00:18,674 - main - INFO - main.py:579 - stop() - Arrêt du système en cours...
+2025-12-11 15:00:18,675 - detection_engine - INFO - detector.py:1027 - stop() - Moteur de détection arrêté
+2025-12-11 15:00:18,675 - main - INFO - main.py:600 - stop() - Moteur de détection arrêté
+2025-12-11 15:00:18,675 - video_stream_manager - INFO - video_stream.py:1375 - shutdown() - Arrêt du VideoStreamManager...
+2025-12-11 15:00:18,676 - video_stream_manager - INFO - video_stream.py:1271 - stop_monitoring() - Monitoring arrêté
+2025-12-11 15:00:18,676 - video_stream_manager - INFO - video_stream.py:1382 - shutdown() - VideoStreamManager arrêté
+2025-12-11 15:00:18,677 - main - INFO - main.py:605 - stop() - Gestionnaire de flux arrêté
+2025-12-11 15:00:18,677 - camera_manager - INFO - camera_manager.py:1068 - shutdown() - Arrêt du CameraManager...
+2025-12-11 15:00:18,677 - camera_manager - INFO - camera_manager.py:936 - stop_monitoring() - Monitoring arrêté
+2025-12-11 15:00:28,786 - camera_manager - INFO - camera_manager.py:1083 - shutdown() - CameraManager arrêté
+2025-12-11 15:00:28,786 - main - INFO - main.py:610 - stop() - Gestionnaire de caméras arrêté
+2025-12-11 15:00:28,788 - alert_manager - INFO - alert_manager.py:485 - stop() - Gestionnaire d'alertes arrêté
+2025-12-11 15:00:28,789 - main - INFO - main.py:615 - stop() - Gestionnaire d'alertes arrêté
+2025-12-11 15:00:28,789 - health_checker - INFO - main.py:142 - stop() - Health checker stopped
+2025-12-11 15:00:28,789 - main - ERROR - main.py:644 - stop() - Erreur lors de l'arrêt: 'SystemMonitor' object has no attribute 'stop'
+2025-12-11 21:31:45,780 - camera_manager - INFO - camera_manager.py:730 - __init__() - CameraManager initialisé (max_workers: 4)
+2025-12-12 21:08:18,993 - main - INFO - main.py:290 - _print_banner() - Initialisation du VideoSupervisionSystem v2.0.0
+2025-12-12 21:08:18,995 - main - INFO - main.py:295 - _load_configuration() - Chargement de la configuration...
+2025-12-12 21:08:18,998 - config - INFO - config.py:382 - load() - Configuration chargée avec succès
+2025-12-12 21:08:18,998 - main - INFO - main.py:305 - _load_configuration() - Configuration chargée avec succès
+2025-12-12 21:08:18,999 - main - INFO - main.py:307 - _load_configuration() - Environnement: development
+2025-12-12 21:08:18,999 - main - INFO - main.py:308 - _load_configuration() - Caméras configurées: 0
+2025-12-12 21:08:19,000 - service_bridge - INFO - service_bridge.py:36 - __init__() - ServiceBridge initialized
+2025-12-12 21:08:19,001 - service_bridge - INFO - service_bridge.py:41 - link_core_system() - Core system linked to service bridge
+2025-12-12 21:08:19,001 - service_bridge - INFO - service_bridge.py:56 - link_core_alert_manager() - Alert manager linked to service bridge
+2025-12-12 21:08:19,001 - service_bridge - INFO - service_bridge.py:65 - link_core_detection_engine() - Detection engine linked to service bridge
+2025-12-12 21:08:19,002 - service_bridge - INFO - service_bridge.py:74 - link_core_parking_supervisor() - Parking supervisor linked to service bridge
+2025-12-12 21:08:19,003 - main - INFO - main.py:257 - __init__() - Service bridge initialized and linked to core system
+2025-12-12 21:08:19,003 - main - INFO - main.py:665 - start() - Démarrage du système de supervision vidéo...
+2025-12-12 21:08:19,004 - main - INFO - main.py:317 - _initialize_components() - Initialisation des composants...
+2025-12-12 21:08:19,007 - alert_manager - INFO - alert_manager.py:376 - _init_database() - Base de données initialisée: storage\database\alerts.db
+2025-12-12 21:08:19,008 - alert_manager - INFO - alert_manager.py:451 - _load_default_rules() - 5 règles chargées par défaut
+2025-12-12 21:08:19,009 - alert_manager - INFO - alert_manager.py:303 - __init__() - Gestionnaire d'alertes initialisé
+2025-12-12 21:08:19,009 - alert_manager - INFO - alert_manager.py:304 - __init__() -   - Email: désactivé
+2025-12-12 21:08:19,010 - alert_manager - INFO - alert_manager.py:305 - __init__() -   - Webhook: désactivé
+2025-12-12 21:08:19,011 - alert_manager - INFO - alert_manager.py:306 - __init__() -   - Logging: activé
+2025-12-12 21:08:19,011 - service_bridge - INFO - service_bridge.py:56 - link_core_alert_manager() - Alert manager linked to service bridge
+2025-12-12 21:08:19,012 - camera_manager - INFO - camera_manager.py:730 - __init__() - CameraManager initialisé (max_workers: 4)
+2025-12-12 21:08:20,049 - video_stream_manager - INFO - video_stream.py:1090 - __init__() - Décodeurs disponibles: ['software', 'nvidia', 'cuda']
+2025-12-12 21:08:20,050 - video_stream_manager - INFO - video_stream.py:1091 - __init__() - Décodeur recommandé: nvidia
+2025-12-12 21:08:20,050 - video_stream_manager - INFO - video_stream.py:1096 - __init__() - VideoStreamManager initialisé (max streams: 8)
+2025-12-12 21:08:20,051 - detector.mog2 - INFO - detector.py:592 - _initialize() - Initialisation du détecteur MOG2
+2025-12-12 21:08:20,087 - detector.mog2 - INFO - detector.py:605 - _initialize() - Détecteur MOG2 initialisé
+2025-12-12 21:08:20,088 - detection_engine - INFO - detector.py:988 - __init__() - Moteur de détection initialisé avec mog2
+2025-12-12 21:08:20,088 - detection_engine - INFO - detector.py:989 - __init__() - Classes cibles: [0]
+2025-12-12 21:08:20,089 - detection_engine - INFO - detector.py:990 - __init__() - GPU: désactivé
+2025-12-12 21:08:20,090 - detection_engine - INFO - detector.py:991 - __init__() - Tracking: désactivé
+2025-12-12 21:08:20,090 - service_bridge - INFO - service_bridge.py:65 - link_core_detection_engine() - Detection engine linked to service bridge
+2025-12-12 21:08:20,091 - license_plate_recognizer - INFO - parking_supervisor.py:396 - __init__() - Reconnaissance de plaques initialisée (mode simulation)
+2025-12-12 21:08:20,092 - parking_supervisor - INFO - parking_supervisor.py:680 - _initialize_components() - Initialisation du moteur de détection...
+2025-12-12 21:08:20,093 - detector.mog2 - INFO - detector.py:592 - _initialize() - Initialisation du détecteur MOG2
+2025-12-12 21:08:20,093 - detector.mog2 - INFO - detector.py:605 - _initialize() - Détecteur MOG2 initialisé
+2025-12-12 21:08:20,095 - detection_engine - INFO - detector.py:988 - __init__() - Moteur de détection initialisé avec mog2
+2025-12-12 21:08:20,096 - detection_engine - INFO - detector.py:989 - __init__() - Classes cibles: [2, 5, 7]
+2025-12-12 21:08:20,097 - detection_engine - INFO - detector.py:990 - __init__() - GPU: désactivé
+2025-12-12 21:08:20,097 - detection_engine - INFO - detector.py:991 - __init__() - Tracking: activé
+2025-12-12 21:08:20,098 - parking_supervisor - INFO - parking_supervisor.py:701 - _initialize_components() - Initialisation du suiveur d'occupation...
+2025-12-12 21:08:20,099 - occupancy_tracker - INFO - occupancy_tracker.py:501 - __init__() - Suiveur d'occupation initialisé avec 0 zones
+2025-12-12 21:08:20,100 - occupancy_tracker - INFO - occupancy_tracker.py:502 - __init__() - Méthode de suivi: centroid
+2025-12-12 21:08:20,100 - occupancy_tracker - INFO - occupancy_tracker.py:503 - __init__() - Détection mouvement: activée
+2025-12-12 21:08:20,101 - parking_supervisor - INFO - parking_supervisor.py:719 - _initialize_components() - Initialisation du vérificateur de sécurité...
+2025-12-12 21:08:20,102 - safety_checker - INFO - safety_check.py:773 - __init__() - Vérificateur de sécurité initialisé
+2025-12-12 21:08:20,102 - safety_checker - INFO - safety_check.py:774 - __init__() - Gilets: activé
+2025-12-12 21:08:20,103 - safety_checker - INFO - safety_check.py:775 - __init__() - Casques: activé
+2025-12-12 21:08:20,103 - safety_checker - INFO - safety_check.py:776 - __init__() - Chaussures: activé
+2025-12-12 21:08:20,104 - parking_supervisor - INFO - parking_supervisor.py:728 - _initialize_components() - Tous les composants initialisés
+2025-12-12 21:08:20,104 - parking_supervisor - INFO - parking_supervisor.py:736 - _initialize_zones() - Initialisation des zones de parking...
+2025-12-12 21:08:20,105 - parking_supervisor - INFO - parking_supervisor.py:784 - _initialize_zones() - 0 zones créées
+2025-12-12 21:08:20,106 - parking_supervisor - INFO - parking_supervisor.py:785 - _initialize_zones() - 0 places créées
+2025-12-12 21:08:20,106 - parking_supervisor - INFO - parking_supervisor.py:672 - __init__() - Superviseur de parking initialisé: Parking Centre-Ville
+2025-12-12 21:08:20,108 - parking_supervisor - INFO - parking_supervisor.py:673 - __init__() - Capacité: 100 places
+2025-12-12 21:08:20,108 - parking_supervisor - INFO - parking_supervisor.py:674 - __init__() - Niveaux: 1
+2025-12-12 21:08:20,109 - service_bridge - INFO - service_bridge.py:74 - link_core_parking_supervisor() - Parking supervisor linked to service bridge
+2025-12-12 21:08:20,109 - main - INFO - main.py:392 - _initialize_components() - Tous les composants initialisés
+2025-12-12 21:08:20,109 - main - INFO - main.py:448 - _setup_signal_handlers() - Gestionnaires de signaux configurés
+2025-12-12 21:08:20,110 - main - INFO - main.py:401 - _start_components() - Démarrage des composants...
+2025-12-12 21:08:20,147 - alert_manager - INFO - alert_manager.py:483 - _load_rules_from_db() - 0 règles chargées depuis la DB
+2025-12-12 21:08:20,150 - alert_manager - INFO - alert_manager.py:697 - _process_alerts_loop() - Démarrage du traitement des alertes
+2025-12-12 21:08:20,151 - alert_manager - INFO - alert_manager.py:1106 - _cleanup_loop() - Démarrage du nettoyage des alertes
+2025-12-12 21:08:20,152 - alert_manager - INFO - alert_manager.py:522 - start() - Gestionnaire d'alertes démarré
+2025-12-12 21:08:20,153 - camera_manager - INFO - camera_manager.py:1075 - start() - CameraManager started
+2025-12-12 21:08:20,155 - camera_manager - INFO - camera_manager.py:939 - start_monitoring() - Monitoring démarré (interval: 5.0s)
+2025-12-12 21:08:20,156 - video_stream_manager - INFO - video_stream.py:1371 - start() - VideoStreamManager started
+2025-12-12 21:08:20,157 - video_stream_manager - INFO - video_stream.py:1263 - start_monitoring() - Monitoring démarré (interval: 2.0s)
+2025-12-12 21:08:20,159 - detection_engine - INFO - detector.py:1176 - _processing_loop() - Démarrage de la boucle de traitement
+2025-12-12 21:08:20,160 - detection_engine - INFO - detector.py:1015 - start() - Moteur de détection démarré
+2025-12-12 21:08:20,163 - detection_engine - INFO - detector.py:1176 - _processing_loop() - Démarrage de la boucle de traitement
+2025-12-12 21:08:20,165 - detection_engine - INFO - detector.py:1015 - start() - Moteur de détection démarré
+2025-12-12 21:08:20,168 - occupancy_tracker - INFO - occupancy_tracker.py:548 - start() - Suiveur d'occupation démarré
+2025-12-12 21:08:20,169 - parking_supervisor - INFO - parking_supervisor.py:912 - _processing_loop() - Démarrage de la boucle de traitement
+2025-12-12 21:08:20,170 - parking_supervisor - INFO - parking_supervisor.py:885 - start() - Superviseur de parking démarré
+2025-12-12 21:08:20,171 - api_server - INFO - main.py:176 - start() - API Server started on 0.0.0.0:5000
+2025-12-12 21:08:20,171 - main - INFO - main.py:428 - _start_components() - API démarrée sur 0.0.0.0:5000
+2025-12-12 21:08:22,173 - main - INFO - main.py:433 - _start_components() - Tous les composants démarrés
+2025-12-12 21:08:22,176 - main - INFO - main.py:565 - _display_loop() - Démarrage de la boucle d'affichage
+2025-12-12 21:08:22,176 - main - INFO - main.py:553 - start_display_window() - Fenêtre d'affichage démarrée
+2025-12-12 21:08:22,182 - main - INFO - main.py:452 - _main_loop() - Démarrage de la boucle principale...
+2025-12-12 21:08:32,891 - main - INFO - main.py:290 - _print_banner() - Initialisation du VideoSupervisionSystem v2.0.0
+2025-12-12 21:08:32,893 - main - INFO - main.py:295 - _load_configuration() - Chargement de la configuration...
+2025-12-12 21:08:32,897 - config - INFO - config.py:382 - load() - Configuration chargée avec succès
+2025-12-12 21:08:32,898 - main - INFO - main.py:305 - _load_configuration() - Configuration chargée avec succès
+2025-12-12 21:08:32,899 - main - INFO - main.py:307 - _load_configuration() - Environnement: development
+2025-12-12 21:08:32,899 - main - INFO - main.py:308 - _load_configuration() - Caméras configurées: 0
+2025-12-12 21:08:32,900 - service_bridge - INFO - service_bridge.py:36 - __init__() - ServiceBridge initialized
+2025-12-12 21:08:32,901 - service_bridge - INFO - service_bridge.py:41 - link_core_system() - Core system linked to service bridge
+2025-12-12 21:08:32,902 - service_bridge - INFO - service_bridge.py:56 - link_core_alert_manager() - Alert manager linked to service bridge
+2025-12-12 21:08:32,902 - service_bridge - INFO - service_bridge.py:65 - link_core_detection_engine() - Detection engine linked to service bridge
+2025-12-12 21:08:32,903 - service_bridge - INFO - service_bridge.py:74 - link_core_parking_supervisor() - Parking supervisor linked to service bridge
+2025-12-12 21:08:32,904 - main - INFO - main.py:257 - __init__() - Service bridge initialized and linked to core system
+2025-12-12 21:08:32,904 - main - INFO - main.py:665 - start() - Démarrage du système de supervision vidéo...
+2025-12-12 21:08:32,905 - main - INFO - main.py:317 - _initialize_components() - Initialisation des composants...
+2025-12-12 21:08:32,911 - alert_manager - INFO - alert_manager.py:376 - _init_database() - Base de données initialisée: storage\database\alerts.db
+2025-12-12 21:08:32,912 - alert_manager - INFO - alert_manager.py:451 - _load_default_rules() - 5 règles chargées par défaut
+2025-12-12 21:08:32,913 - alert_manager - INFO - alert_manager.py:303 - __init__() - Gestionnaire d'alertes initialisé
+2025-12-12 21:08:32,913 - alert_manager - INFO - alert_manager.py:304 - __init__() -   - Email: désactivé
+2025-12-12 21:08:32,914 - alert_manager - INFO - alert_manager.py:305 - __init__() -   - Webhook: désactivé
+2025-12-12 21:08:32,915 - alert_manager - INFO - alert_manager.py:306 - __init__() -   - Logging: activé
+2025-12-12 21:08:32,915 - service_bridge - INFO - service_bridge.py:56 - link_core_alert_manager() - Alert manager linked to service bridge
+2025-12-12 21:08:32,916 - camera_manager - INFO - camera_manager.py:730 - __init__() - CameraManager initialisé (max_workers: 4)
+2025-12-12 21:08:34,258 - video_stream_manager - INFO - video_stream.py:1090 - __init__() - Décodeurs disponibles: ['software', 'nvidia', 'cuda']
+2025-12-12 21:08:34,259 - video_stream_manager - INFO - video_stream.py:1091 - __init__() - Décodeur recommandé: nvidia
+2025-12-12 21:08:34,260 - video_stream_manager - INFO - video_stream.py:1096 - __init__() - VideoStreamManager initialisé (max streams: 8)
+2025-12-12 21:08:34,262 - detector.mog2 - INFO - detector.py:592 - _initialize() - Initialisation du détecteur MOG2
+2025-12-12 21:08:34,263 - detector.mog2 - INFO - detector.py:605 - _initialize() - Détecteur MOG2 initialisé
+2025-12-12 21:08:34,264 - detection_engine - INFO - detector.py:988 - __init__() - Moteur de détection initialisé avec mog2
+2025-12-12 21:08:34,264 - detection_engine - INFO - detector.py:989 - __init__() - Classes cibles: [0]
+2025-12-12 21:08:34,265 - detection_engine - INFO - detector.py:990 - __init__() - GPU: désactivé
+2025-12-12 21:08:34,266 - detection_engine - INFO - detector.py:991 - __init__() - Tracking: désactivé
+2025-12-12 21:08:34,266 - service_bridge - INFO - service_bridge.py:65 - link_core_detection_engine() - Detection engine linked to service bridge
+2025-12-12 21:08:34,267 - license_plate_recognizer - INFO - parking_supervisor.py:396 - __init__() - Reconnaissance de plaques initialisée (mode simulation)
+2025-12-12 21:08:34,268 - parking_supervisor - INFO - parking_supervisor.py:680 - _initialize_components() - Initialisation du moteur de détection...
+2025-12-12 21:08:34,269 - detector.mog2 - INFO - detector.py:592 - _initialize() - Initialisation du détecteur MOG2
+2025-12-12 21:08:34,270 - detector.mog2 - INFO - detector.py:605 - _initialize() - Détecteur MOG2 initialisé
+2025-12-12 21:08:34,270 - detection_engine - INFO - detector.py:988 - __init__() - Moteur de détection initialisé avec mog2
+2025-12-12 21:08:34,271 - detection_engine - INFO - detector.py:989 - __init__() - Classes cibles: [2, 5, 7]
+2025-12-12 21:08:34,271 - detection_engine - INFO - detector.py:990 - __init__() - GPU: désactivé
+2025-12-12 21:08:34,272 - detection_engine - INFO - detector.py:991 - __init__() - Tracking: activé
+2025-12-12 21:08:34,272 - parking_supervisor - INFO - parking_supervisor.py:701 - _initialize_components() - Initialisation du suiveur d'occupation...
+2025-12-12 21:08:34,273 - occupancy_tracker - INFO - occupancy_tracker.py:501 - __init__() - Suiveur d'occupation initialisé avec 0 zones
+2025-12-12 21:08:34,274 - occupancy_tracker - INFO - occupancy_tracker.py:502 - __init__() - Méthode de suivi: centroid
+2025-12-12 21:08:34,274 - occupancy_tracker - INFO - occupancy_tracker.py:503 - __init__() - Détection mouvement: activée
+2025-12-12 21:08:34,275 - parking_supervisor - INFO - parking_supervisor.py:719 - _initialize_components() - Initialisation du vérificateur de sécurité...
+2025-12-12 21:08:34,277 - safety_checker - INFO - safety_check.py:773 - __init__() - Vérificateur de sécurité initialisé
+2025-12-12 21:08:34,279 - safety_checker - INFO - safety_check.py:774 - __init__() - Gilets: activé
+2025-12-12 21:08:34,279 - safety_checker - INFO - safety_check.py:775 - __init__() - Casques: activé
+2025-12-12 21:08:34,280 - safety_checker - INFO - safety_check.py:776 - __init__() - Chaussures: activé
+2025-12-12 21:08:34,281 - parking_supervisor - INFO - parking_supervisor.py:728 - _initialize_components() - Tous les composants initialisés
+2025-12-12 21:08:34,281 - parking_supervisor - INFO - parking_supervisor.py:736 - _initialize_zones() - Initialisation des zones de parking...
+2025-12-12 21:08:34,283 - parking_supervisor - INFO - parking_supervisor.py:784 - _initialize_zones() - 0 zones créées
+2025-12-12 21:08:34,283 - parking_supervisor - INFO - parking_supervisor.py:785 - _initialize_zones() - 0 places créées
+2025-12-12 21:08:34,285 - parking_supervisor - INFO - parking_supervisor.py:672 - __init__() - Superviseur de parking initialisé: Parking Centre-Ville
+2025-12-12 21:08:34,285 - parking_supervisor - INFO - parking_supervisor.py:673 - __init__() - Capacité: 100 places
+2025-12-12 21:08:34,286 - parking_supervisor - INFO - parking_supervisor.py:674 - __init__() - Niveaux: 1
+2025-12-12 21:08:34,287 - service_bridge - INFO - service_bridge.py:74 - link_core_parking_supervisor() - Parking supervisor linked to service bridge
+2025-12-12 21:08:34,288 - main - INFO - main.py:392 - _initialize_components() - Tous les composants initialisés
+2025-12-12 21:08:34,288 - main - INFO - main.py:448 - _setup_signal_handlers() - Gestionnaires de signaux configurés
+2025-12-12 21:08:34,289 - main - INFO - main.py:401 - _start_components() - Démarrage des composants...
+2025-12-12 21:08:34,325 - alert_manager - INFO - alert_manager.py:483 - _load_rules_from_db() - 0 règles chargées depuis la DB
+2025-12-12 21:08:34,328 - alert_manager - INFO - alert_manager.py:697 - _process_alerts_loop() - Démarrage du traitement des alertes
+2025-12-12 21:08:34,329 - alert_manager - INFO - alert_manager.py:1106 - _cleanup_loop() - Démarrage du nettoyage des alertes
+2025-12-12 21:08:34,329 - alert_manager - INFO - alert_manager.py:522 - start() - Gestionnaire d'alertes démarré
+2025-12-12 21:08:34,331 - camera_manager - INFO - camera_manager.py:1075 - start() - CameraManager started
+2025-12-12 21:08:34,333 - camera_manager - INFO - camera_manager.py:939 - start_monitoring() - Monitoring démarré (interval: 5.0s)
+2025-12-12 21:08:34,334 - video_stream_manager - INFO - video_stream.py:1371 - start() - VideoStreamManager started
+2025-12-12 21:08:34,335 - video_stream_manager - INFO - video_stream.py:1263 - start_monitoring() - Monitoring démarré (interval: 2.0s)
+2025-12-12 21:08:34,337 - detection_engine - INFO - detector.py:1176 - _processing_loop() - Démarrage de la boucle de traitement
+2025-12-12 21:08:34,338 - detection_engine - INFO - detector.py:1015 - start() - Moteur de détection démarré
+2025-12-12 21:08:34,340 - detection_engine - INFO - detector.py:1176 - _processing_loop() - Démarrage de la boucle de traitement
+2025-12-12 21:08:34,340 - detection_engine - INFO - detector.py:1015 - start() - Moteur de détection démarré
+2025-12-12 21:08:34,345 - occupancy_tracker - INFO - occupancy_tracker.py:548 - start() - Suiveur d'occupation démarré
+2025-12-12 21:08:34,347 - parking_supervisor - INFO - parking_supervisor.py:912 - _processing_loop() - Démarrage de la boucle de traitement
+2025-12-12 21:08:34,348 - parking_supervisor - INFO - parking_supervisor.py:885 - start() - Superviseur de parking démarré
+2025-12-12 21:08:34,349 - api_server - INFO - main.py:176 - start() - API Server started on 0.0.0.0:5000
+2025-12-12 21:08:34,350 - main - INFO - main.py:428 - _start_components() - API démarrée sur 0.0.0.0:5000
+2025-12-12 21:08:36,351 - main - INFO - main.py:433 - _start_components() - Tous les composants démarrés
+2025-12-12 21:08:36,353 - main - INFO - main.py:565 - _display_loop() - Démarrage de la boucle d'affichage
+2025-12-12 21:08:36,354 - main - INFO - main.py:553 - start_display_window() - Fenêtre d'affichage démarrée
+2025-12-12 21:08:36,358 - main - INFO - main.py:452 - _main_loop() - Démarrage de la boucle principale...
+2025-12-12 21:09:18,350 - main - INFO - main.py:290 - _print_banner() - Initialisation du VideoSupervisionSystem v2.0.0
+2025-12-12 21:09:18,351 - main - INFO - main.py:295 - _load_configuration() - Chargement de la configuration...
+2025-12-12 21:09:18,356 - config - INFO - config.py:382 - load() - Configuration chargée avec succès
+2025-12-12 21:09:18,359 - main - INFO - main.py:305 - _load_configuration() - Configuration chargée avec succès
+2025-12-12 21:09:18,360 - main - INFO - main.py:307 - _load_configuration() - Environnement: development
+2025-12-12 21:09:18,361 - main - INFO - main.py:308 - _load_configuration() - Caméras configurées: 0
+2025-12-12 21:09:18,362 - service_bridge - INFO - service_bridge.py:36 - __init__() - ServiceBridge initialized
+2025-12-12 21:09:18,363 - service_bridge - INFO - service_bridge.py:41 - link_core_system() - Core system linked to service bridge
+2025-12-12 21:09:18,364 - service_bridge - INFO - service_bridge.py:56 - link_core_alert_manager() - Alert manager linked to service bridge
+2025-12-12 21:09:18,400 - service_bridge - INFO - service_bridge.py:65 - link_core_detection_engine() - Detection engine linked to service bridge
+2025-12-12 21:09:18,440 - service_bridge - INFO - service_bridge.py:74 - link_core_parking_supervisor() - Parking supervisor linked to service bridge
+2025-12-12 21:09:18,446 - main - INFO - main.py:257 - __init__() - Service bridge initialized and linked to core system
+2025-12-12 21:09:18,484 - main - INFO - main.py:665 - start() - Démarrage du système de supervision vidéo...
+2025-12-12 21:09:18,496 - main - INFO - main.py:317 - _initialize_components() - Initialisation des composants...
+2025-12-12 21:09:18,514 - alert_manager - INFO - alert_manager.py:376 - _init_database() - Base de données initialisée: storage\database\alerts.db
+2025-12-12 21:09:18,515 - alert_manager - INFO - alert_manager.py:451 - _load_default_rules() - 5 règles chargées par défaut
+2025-12-12 21:09:18,515 - alert_manager - INFO - alert_manager.py:303 - __init__() - Gestionnaire d'alertes initialisé
+2025-12-12 21:09:18,516 - alert_manager - INFO - alert_manager.py:304 - __init__() -   - Email: désactivé
+2025-12-12 21:09:18,516 - alert_manager - INFO - alert_manager.py:305 - __init__() -   - Webhook: désactivé
+2025-12-12 21:09:18,517 - alert_manager - INFO - alert_manager.py:306 - __init__() -   - Logging: activé
+2025-12-12 21:09:18,517 - service_bridge - INFO - service_bridge.py:56 - link_core_alert_manager() - Alert manager linked to service bridge
+2025-12-12 21:09:18,517 - camera_manager - INFO - camera_manager.py:730 - __init__() - CameraManager initialisé (max_workers: 4)
+2025-12-12 21:09:19,484 - video_stream_manager - INFO - video_stream.py:1090 - __init__() - Décodeurs disponibles: ['software', 'nvidia', 'cuda']
+2025-12-12 21:09:19,486 - video_stream_manager - INFO - video_stream.py:1091 - __init__() - Décodeur recommandé: nvidia
+2025-12-12 21:09:19,487 - video_stream_manager - INFO - video_stream.py:1096 - __init__() - VideoStreamManager initialisé (max streams: 8)
+2025-12-12 21:09:19,487 - detector.mog2 - INFO - detector.py:592 - _initialize() - Initialisation du détecteur MOG2
+2025-12-12 21:09:19,488 - detector.mog2 - INFO - detector.py:605 - _initialize() - Détecteur MOG2 initialisé
+2025-12-12 21:09:19,489 - detection_engine - INFO - detector.py:988 - __init__() - Moteur de détection initialisé avec mog2
+2025-12-12 21:09:19,490 - detection_engine - INFO - detector.py:989 - __init__() - Classes cibles: [0]
+2025-12-12 21:09:19,490 - detection_engine - INFO - detector.py:990 - __init__() - GPU: désactivé
+2025-12-12 21:09:19,491 - detection_engine - INFO - detector.py:991 - __init__() - Tracking: désactivé
+2025-12-12 21:09:19,491 - service_bridge - INFO - service_bridge.py:65 - link_core_detection_engine() - Detection engine linked to service bridge
+2025-12-12 21:09:19,492 - license_plate_recognizer - INFO - parking_supervisor.py:396 - __init__() - Reconnaissance de plaques initialisée (mode simulation)
+2025-12-12 21:09:19,493 - parking_supervisor - INFO - parking_supervisor.py:680 - _initialize_components() - Initialisation du moteur de détection...
+2025-12-12 21:09:19,494 - detector.mog2 - INFO - detector.py:592 - _initialize() - Initialisation du détecteur MOG2
+2025-12-12 21:09:19,495 - detector.mog2 - INFO - detector.py:605 - _initialize() - Détecteur MOG2 initialisé
+2025-12-12 21:09:19,495 - detection_engine - INFO - detector.py:988 - __init__() - Moteur de détection initialisé avec mog2
+2025-12-12 21:09:19,496 - detection_engine - INFO - detector.py:989 - __init__() - Classes cibles: [2, 5, 7]
+2025-12-12 21:09:19,496 - detection_engine - INFO - detector.py:990 - __init__() - GPU: désactivé
+2025-12-12 21:09:19,496 - detection_engine - INFO - detector.py:991 - __init__() - Tracking: activé
+2025-12-12 21:09:19,498 - parking_supervisor - INFO - parking_supervisor.py:701 - _initialize_components() - Initialisation du suiveur d'occupation...
+2025-12-12 21:09:19,498 - occupancy_tracker - INFO - occupancy_tracker.py:501 - __init__() - Suiveur d'occupation initialisé avec 0 zones
+2025-12-12 21:09:19,499 - occupancy_tracker - INFO - occupancy_tracker.py:502 - __init__() - Méthode de suivi: centroid
+2025-12-12 21:09:19,499 - occupancy_tracker - INFO - occupancy_tracker.py:503 - __init__() - Détection mouvement: activée
+2025-12-12 21:09:19,500 - parking_supervisor - INFO - parking_supervisor.py:719 - _initialize_components() - Initialisation du vérificateur de sécurité...
+2025-12-12 21:09:19,500 - safety_checker - INFO - safety_check.py:773 - __init__() - Vérificateur de sécurité initialisé
+2025-12-12 21:09:19,501 - safety_checker - INFO - safety_check.py:774 - __init__() - Gilets: activé
+2025-12-12 21:09:19,501 - safety_checker - INFO - safety_check.py:775 - __init__() - Casques: activé
+2025-12-12 21:09:19,503 - safety_checker - INFO - safety_check.py:776 - __init__() - Chaussures: activé
+2025-12-12 21:09:19,504 - parking_supervisor - INFO - parking_supervisor.py:728 - _initialize_components() - Tous les composants initialisés
+2025-12-12 21:09:19,504 - parking_supervisor - INFO - parking_supervisor.py:736 - _initialize_zones() - Initialisation des zones de parking...
+2025-12-12 21:09:19,505 - parking_supervisor - INFO - parking_supervisor.py:784 - _initialize_zones() - 0 zones créées
+2025-12-12 21:09:19,506 - parking_supervisor - INFO - parking_supervisor.py:785 - _initialize_zones() - 0 places créées
+2025-12-12 21:09:19,506 - parking_supervisor - INFO - parking_supervisor.py:672 - __init__() - Superviseur de parking initialisé: Parking Centre-Ville
+2025-12-12 21:09:19,507 - parking_supervisor - INFO - parking_supervisor.py:673 - __init__() - Capacité: 100 places
+2025-12-12 21:09:19,508 - parking_supervisor - INFO - parking_supervisor.py:674 - __init__() - Niveaux: 1
+2025-12-12 21:09:19,508 - service_bridge - INFO - service_bridge.py:74 - link_core_parking_supervisor() - Parking supervisor linked to service bridge
+2025-12-12 21:09:19,509 - main - INFO - main.py:392 - _initialize_components() - Tous les composants initialisés
+2025-12-12 21:09:19,510 - main - INFO - main.py:448 - _setup_signal_handlers() - Gestionnaires de signaux configurés
+2025-12-12 21:09:19,510 - main - INFO - main.py:401 - _start_components() - Démarrage des composants...
+2025-12-12 21:09:19,545 - alert_manager - INFO - alert_manager.py:483 - _load_rules_from_db() - 0 règles chargées depuis la DB
+2025-12-12 21:09:19,547 - alert_manager - INFO - alert_manager.py:697 - _process_alerts_loop() - Démarrage du traitement des alertes
+2025-12-12 21:09:19,548 - alert_manager - INFO - alert_manager.py:1106 - _cleanup_loop() - Démarrage du nettoyage des alertes
+2025-12-12 21:09:19,548 - alert_manager - INFO - alert_manager.py:522 - start() - Gestionnaire d'alertes démarré
+2025-12-12 21:09:19,549 - camera_manager - INFO - camera_manager.py:1075 - start() - CameraManager started
+2025-12-12 21:09:19,551 - camera_manager - INFO - camera_manager.py:939 - start_monitoring() - Monitoring démarré (interval: 5.0s)
+2025-12-12 21:09:19,553 - video_stream_manager - INFO - video_stream.py:1371 - start() - VideoStreamManager started
+2025-12-12 21:09:19,554 - video_stream_manager - INFO - video_stream.py:1263 - start_monitoring() - Monitoring démarré (interval: 2.0s)
+2025-12-12 21:09:19,557 - detection_engine - INFO - detector.py:1176 - _processing_loop() - Démarrage de la boucle de traitement
+2025-12-12 21:09:19,558 - detection_engine - INFO - detector.py:1015 - start() - Moteur de détection démarré
+2025-12-12 21:09:19,561 - detection_engine - INFO - detector.py:1176 - _processing_loop() - Démarrage de la boucle de traitement
+2025-12-12 21:09:19,601 - detection_engine - INFO - detector.py:1015 - start() - Moteur de détection démarré
+2025-12-12 21:09:19,606 - occupancy_tracker - INFO - occupancy_tracker.py:548 - start() - Suiveur d'occupation démarré
+2025-12-12 21:09:19,608 - parking_supervisor - INFO - parking_supervisor.py:912 - _processing_loop() - Démarrage de la boucle de traitement
+2025-12-12 21:09:19,609 - parking_supervisor - INFO - parking_supervisor.py:885 - start() - Superviseur de parking démarré
+2025-12-12 21:09:19,610 - api_server - INFO - main.py:176 - start() - API Server started on 0.0.0.0:5000
+2025-12-12 21:09:19,611 - main - INFO - main.py:428 - _start_components() - API démarrée sur 0.0.0.0:5000
+2025-12-12 21:09:21,613 - main - INFO - main.py:433 - _start_components() - Tous les composants démarrés
+2025-12-12 21:09:21,615 - main - INFO - main.py:565 - _display_loop() - Démarrage de la boucle d'affichage
+2025-12-12 21:09:21,616 - main - INFO - main.py:553 - start_display_window() - Fenêtre d'affichage démarrée
+2025-12-12 21:09:21,619 - main - INFO - main.py:452 - _main_loop() - Démarrage de la boucle principale...
+2025-12-12 21:10:51,624 - main - INFO - main.py:443 - signal_handler() - Signal 2 reçu, arrêt propre en cours...
+2025-12-12 21:10:51,627 - main - INFO - main.py:703 - stop() - Arrêt du système en cours...
+2025-12-12 21:10:51,649 - api_server - INFO - main.py:185 - stop() - API Server stopped
+2025-12-12 21:10:51,653 - main - INFO - main.py:714 - stop() - API arrêtée
+2025-12-12 21:10:57,380 - detection_engine - INFO - detector.py:1027 - stop() - Moteur de détection arrêté
+2025-12-12 21:11:18,095 - main - INFO - main.py:290 - _print_banner() - Initialisation du VideoSupervisionSystem v2.0.0
+2025-12-12 21:11:18,096 - main - INFO - main.py:295 - _load_configuration() - Chargement de la configuration...
+2025-12-12 21:11:18,099 - config - INFO - config.py:382 - load() - Configuration chargée avec succès
+2025-12-12 21:11:18,100 - main - INFO - main.py:305 - _load_configuration() - Configuration chargée avec succès
+2025-12-12 21:11:18,101 - main - INFO - main.py:307 - _load_configuration() - Environnement: development
+2025-12-12 21:11:18,103 - main - INFO - main.py:308 - _load_configuration() - Caméras configurées: 0
+2025-12-12 21:11:18,103 - service_bridge - INFO - service_bridge.py:36 - __init__() - ServiceBridge initialized
+2025-12-12 21:11:18,104 - service_bridge - INFO - service_bridge.py:41 - link_core_system() - Core system linked to service bridge
+2025-12-12 21:11:18,105 - service_bridge - INFO - service_bridge.py:56 - link_core_alert_manager() - Alert manager linked to service bridge
+2025-12-12 21:11:18,105 - service_bridge - INFO - service_bridge.py:65 - link_core_detection_engine() - Detection engine linked to service bridge
+2025-12-12 21:11:18,106 - service_bridge - INFO - service_bridge.py:74 - link_core_parking_supervisor() - Parking supervisor linked to service bridge
+2025-12-12 21:11:18,107 - main - INFO - main.py:257 - __init__() - Service bridge initialized and linked to core system
+2025-12-12 21:11:18,107 - main - INFO - main.py:665 - start() - Démarrage du système de supervision vidéo...
+2025-12-12 21:11:18,108 - main - INFO - main.py:317 - _initialize_components() - Initialisation des composants...
+2025-12-12 21:11:18,114 - alert_manager - INFO - alert_manager.py:376 - _init_database() - Base de données initialisée: storage\database\alerts.db
+2025-12-12 21:11:18,115 - alert_manager - INFO - alert_manager.py:451 - _load_default_rules() - 5 règles chargées par défaut
+2025-12-12 21:11:18,115 - alert_manager - INFO - alert_manager.py:303 - __init__() - Gestionnaire d'alertes initialisé
+2025-12-12 21:11:18,116 - alert_manager - INFO - alert_manager.py:304 - __init__() -   - Email: désactivé
+2025-12-12 21:11:18,118 - alert_manager - INFO - alert_manager.py:305 - __init__() -   - Webhook: désactivé
+2025-12-12 21:11:18,118 - alert_manager - INFO - alert_manager.py:306 - __init__() -   - Logging: activé
+2025-12-12 21:11:18,119 - service_bridge - INFO - service_bridge.py:56 - link_core_alert_manager() - Alert manager linked to service bridge
+2025-12-12 21:11:18,120 - camera_manager - INFO - camera_manager.py:730 - __init__() - CameraManager initialisé (max_workers: 4)
+2025-12-12 21:11:19,198 - video_stream_manager - INFO - video_stream.py:1090 - __init__() - Décodeurs disponibles: ['software', 'nvidia', 'cuda']
+2025-12-12 21:11:19,198 - video_stream_manager - INFO - video_stream.py:1091 - __init__() - Décodeur recommandé: nvidia
+2025-12-12 21:11:19,199 - video_stream_manager - INFO - video_stream.py:1096 - __init__() - VideoStreamManager initialisé (max streams: 8)
+2025-12-12 21:11:19,200 - detector.mog2 - INFO - detector.py:592 - _initialize() - Initialisation du détecteur MOG2
+2025-12-12 21:11:19,201 - detector.mog2 - INFO - detector.py:605 - _initialize() - Détecteur MOG2 initialisé
+2025-12-12 21:11:19,201 - detection_engine - INFO - detector.py:988 - __init__() - Moteur de détection initialisé avec mog2
+2025-12-12 21:11:19,202 - detection_engine - INFO - detector.py:989 - __init__() - Classes cibles: [0]
+2025-12-12 21:11:19,203 - detection_engine - INFO - detector.py:990 - __init__() - GPU: désactivé
+2025-12-12 21:11:19,203 - detection_engine - INFO - detector.py:991 - __init__() - Tracking: désactivé
+2025-12-12 21:11:19,204 - service_bridge - INFO - service_bridge.py:65 - link_core_detection_engine() - Detection engine linked to service bridge
+2025-12-12 21:11:19,205 - license_plate_recognizer - INFO - parking_supervisor.py:396 - __init__() - Reconnaissance de plaques initialisée (mode simulation)
+2025-12-12 21:11:19,205 - parking_supervisor - INFO - parking_supervisor.py:680 - _initialize_components() - Initialisation du moteur de détection...
+2025-12-12 21:11:19,206 - detector.mog2 - INFO - detector.py:592 - _initialize() - Initialisation du détecteur MOG2
+2025-12-12 21:11:19,206 - detector.mog2 - INFO - detector.py:605 - _initialize() - Détecteur MOG2 initialisé
+2025-12-12 21:11:19,207 - detection_engine - INFO - detector.py:988 - __init__() - Moteur de détection initialisé avec mog2
+2025-12-12 21:11:19,208 - detection_engine - INFO - detector.py:989 - __init__() - Classes cibles: [2, 5, 7]
+2025-12-12 21:11:19,208 - detection_engine - INFO - detector.py:990 - __init__() - GPU: désactivé
+2025-12-12 21:11:19,210 - detection_engine - INFO - detector.py:991 - __init__() - Tracking: activé
+2025-12-12 21:11:19,210 - parking_supervisor - INFO - parking_supervisor.py:701 - _initialize_components() - Initialisation du suiveur d'occupation...
+2025-12-12 21:11:19,211 - occupancy_tracker - INFO - occupancy_tracker.py:501 - __init__() - Suiveur d'occupation initialisé avec 0 zones
+2025-12-12 21:11:19,211 - occupancy_tracker - INFO - occupancy_tracker.py:502 - __init__() - Méthode de suivi: centroid
+2025-12-12 21:11:19,212 - occupancy_tracker - INFO - occupancy_tracker.py:503 - __init__() - Détection mouvement: activée
+2025-12-12 21:11:19,212 - parking_supervisor - INFO - parking_supervisor.py:719 - _initialize_components() - Initialisation du vérificateur de sécurité...
+2025-12-12 21:11:19,213 - safety_checker - INFO - safety_check.py:773 - __init__() - Vérificateur de sécurité initialisé
+2025-12-12 21:11:19,214 - safety_checker - INFO - safety_check.py:774 - __init__() - Gilets: activé
+2025-12-12 21:11:19,214 - safety_checker - INFO - safety_check.py:775 - __init__() - Casques: activé
+2025-12-12 21:11:19,214 - safety_checker - INFO - safety_check.py:776 - __init__() - Chaussures: activé
+2025-12-12 21:11:19,215 - parking_supervisor - INFO - parking_supervisor.py:728 - _initialize_components() - Tous les composants initialisés
+2025-12-12 21:11:19,216 - parking_supervisor - INFO - parking_supervisor.py:736 - _initialize_zones() - Initialisation des zones de parking...
+2025-12-12 21:11:19,216 - parking_supervisor - INFO - parking_supervisor.py:784 - _initialize_zones() - 0 zones créées
+2025-12-12 21:11:19,218 - parking_supervisor - INFO - parking_supervisor.py:785 - _initialize_zones() - 0 places créées
+2025-12-12 21:11:19,218 - parking_supervisor - INFO - parking_supervisor.py:672 - __init__() - Superviseur de parking initialisé: Parking Centre-Ville
+2025-12-12 21:11:19,219 - parking_supervisor - INFO - parking_supervisor.py:673 - __init__() - Capacité: 100 places
+2025-12-12 21:11:19,220 - parking_supervisor - INFO - parking_supervisor.py:674 - __init__() - Niveaux: 1
+2025-12-12 21:11:19,220 - service_bridge - INFO - service_bridge.py:74 - link_core_parking_supervisor() - Parking supervisor linked to service bridge
+2025-12-12 21:11:19,221 - main - INFO - main.py:392 - _initialize_components() - Tous les composants initialisés
+2025-12-12 21:11:19,222 - main - INFO - main.py:448 - _setup_signal_handlers() - Gestionnaires de signaux configurés
+2025-12-12 21:11:19,222 - main - INFO - main.py:401 - _start_components() - Démarrage des composants...
+2025-12-12 21:11:19,256 - alert_manager - INFO - alert_manager.py:483 - _load_rules_from_db() - 0 règles chargées depuis la DB
+2025-12-12 21:11:19,258 - alert_manager - INFO - alert_manager.py:697 - _process_alerts_loop() - Démarrage du traitement des alertes
+2025-12-12 21:11:19,259 - alert_manager - INFO - alert_manager.py:1106 - _cleanup_loop() - Démarrage du nettoyage des alertes
+2025-12-12 21:11:19,260 - alert_manager - INFO - alert_manager.py:522 - start() - Gestionnaire d'alertes démarré
+2025-12-12 21:11:19,261 - camera_manager - INFO - camera_manager.py:1075 - start() - CameraManager started
+2025-12-12 21:11:19,263 - camera_manager - INFO - camera_manager.py:939 - start_monitoring() - Monitoring démarré (interval: 5.0s)
+2025-12-12 21:11:19,263 - camera_manager - INFO - camera_manager.py:1088 - _load_cameras_from_config() - Chargement de 0 caméras depuis la configuration
+2025-12-12 21:11:19,264 - video_stream_manager - INFO - video_stream.py:1371 - start() - VideoStreamManager started
+2025-12-12 21:11:19,266 - video_stream_manager - INFO - video_stream.py:1263 - start_monitoring() - Monitoring démarré (interval: 2.0s)
+2025-12-12 21:11:19,268 - detection_engine - INFO - detector.py:1176 - _processing_loop() - Démarrage de la boucle de traitement
+2025-12-12 21:11:19,270 - detection_engine - INFO - detector.py:1015 - start() - Moteur de détection démarré
+2025-12-12 21:11:19,272 - detection_engine - INFO - detector.py:1176 - _processing_loop() - Démarrage de la boucle de traitement
+2025-12-12 21:11:19,273 - detection_engine - INFO - detector.py:1015 - start() - Moteur de détection démarré
+2025-12-12 21:11:19,276 - occupancy_tracker - INFO - occupancy_tracker.py:548 - start() - Suiveur d'occupation démarré
+2025-12-12 21:11:19,277 - parking_supervisor - INFO - parking_supervisor.py:912 - _processing_loop() - Démarrage de la boucle de traitement
+2025-12-12 21:11:19,279 - parking_supervisor - INFO - parking_supervisor.py:885 - start() - Superviseur de parking démarré
+2025-12-12 21:11:19,280 - api_server - INFO - main.py:176 - start() - API Server started on 0.0.0.0:5000
+2025-12-12 21:11:19,280 - main - INFO - main.py:428 - _start_components() - API démarrée sur 0.0.0.0:5000
+2025-12-12 21:11:21,281 - main - INFO - main.py:433 - _start_components() - Tous les composants démarrés
+2025-12-12 21:11:21,286 - main - INFO - main.py:565 - _display_loop() - Démarrage de la boucle d'affichage
+2025-12-12 21:11:21,286 - main - INFO - main.py:553 - start_display_window() - Fenêtre d'affichage démarrée
+2025-12-12 21:11:21,290 - main - INFO - main.py:452 - _main_loop() - Démarrage de la boucle principale...
+2025-12-12 21:23:10,354 - main - INFO - main.py:290 - _print_banner() - Initialisation du VideoSupervisionSystem v2.0.0
+2025-12-12 21:23:10,355 - main - INFO - main.py:295 - _load_configuration() - Chargement de la configuration...
+2025-12-12 21:23:10,358 - config - INFO - config.py:382 - load() - Configuration chargée avec succès
+2025-12-12 21:23:10,358 - main - INFO - main.py:305 - _load_configuration() - Configuration chargée avec succès
+2025-12-12 21:23:10,360 - main - INFO - main.py:307 - _load_configuration() - Environnement: development
+2025-12-12 21:23:10,361 - main - INFO - main.py:308 - _load_configuration() - Caméras configurées: 0
+2025-12-12 21:23:10,361 - service_bridge - INFO - service_bridge.py:36 - __init__() - ServiceBridge initialized
+2025-12-12 21:23:10,362 - service_bridge - INFO - service_bridge.py:41 - link_core_system() - Core system linked to service bridge
+2025-12-12 21:23:10,363 - service_bridge - INFO - service_bridge.py:56 - link_core_alert_manager() - Alert manager linked to service bridge
+2025-12-12 21:23:10,364 - service_bridge - INFO - service_bridge.py:65 - link_core_detection_engine() - Detection engine linked to service bridge
+2025-12-12 21:23:10,364 - service_bridge - INFO - service_bridge.py:74 - link_core_parking_supervisor() - Parking supervisor linked to service bridge
+2025-12-12 21:23:10,365 - main - INFO - main.py:257 - __init__() - Service bridge initialized and linked to core system
+2025-12-12 21:23:10,365 - main - INFO - main.py:665 - start() - Démarrage du système de supervision vidéo...
+2025-12-12 21:23:10,366 - main - INFO - main.py:317 - _initialize_components() - Initialisation des composants...
+2025-12-12 21:23:10,373 - alert_manager - INFO - alert_manager.py:376 - _init_database() - Base de données initialisée: storage\database\alerts.db
+2025-12-12 21:23:10,374 - alert_manager - INFO - alert_manager.py:451 - _load_default_rules() - 5 règles chargées par défaut
+2025-12-12 21:23:10,375 - alert_manager - INFO - alert_manager.py:303 - __init__() - Gestionnaire d'alertes initialisé
+2025-12-12 21:23:10,375 - alert_manager - INFO - alert_manager.py:304 - __init__() -   - Email: désactivé
+2025-12-12 21:23:10,376 - alert_manager - INFO - alert_manager.py:305 - __init__() -   - Webhook: désactivé
+2025-12-12 21:23:10,377 - alert_manager - INFO - alert_manager.py:306 - __init__() -   - Logging: activé
+2025-12-12 21:23:10,378 - service_bridge - INFO - service_bridge.py:56 - link_core_alert_manager() - Alert manager linked to service bridge
+2025-12-12 21:23:10,378 - camera_manager - INFO - camera_manager.py:730 - __init__() - CameraManager initialisé (max_workers: 4)
+2025-12-12 21:23:11,472 - video_stream_manager - INFO - video_stream.py:1090 - __init__() - Décodeurs disponibles: ['software', 'nvidia', 'cuda']
+2025-12-12 21:23:11,473 - video_stream_manager - INFO - video_stream.py:1091 - __init__() - Décodeur recommandé: nvidia
+2025-12-12 21:23:11,474 - video_stream_manager - INFO - video_stream.py:1096 - __init__() - VideoStreamManager initialisé (max streams: 8)
+2025-12-12 21:23:11,475 - detector.mog2 - INFO - detector.py:592 - _initialize() - Initialisation du détecteur MOG2
+2025-12-12 21:23:11,476 - detector.mog2 - INFO - detector.py:605 - _initialize() - Détecteur MOG2 initialisé
+2025-12-12 21:23:11,476 - detection_engine - INFO - detector.py:988 - __init__() - Moteur de détection initialisé avec mog2
+2025-12-12 21:23:11,477 - detection_engine - INFO - detector.py:989 - __init__() - Classes cibles: [0]
+2025-12-12 21:23:11,478 - detection_engine - INFO - detector.py:990 - __init__() - GPU: désactivé
+2025-12-12 21:23:11,478 - detection_engine - INFO - detector.py:991 - __init__() - Tracking: désactivé
+2025-12-12 21:23:11,478 - service_bridge - INFO - service_bridge.py:65 - link_core_detection_engine() - Detection engine linked to service bridge
+2025-12-12 21:23:11,480 - license_plate_recognizer - INFO - parking_supervisor.py:396 - __init__() - Reconnaissance de plaques initialisée (mode simulation)
+2025-12-12 21:23:11,481 - parking_supervisor - INFO - parking_supervisor.py:680 - _initialize_components() - Initialisation du moteur de détection...
+2025-12-12 21:23:11,482 - detector.mog2 - INFO - detector.py:592 - _initialize() - Initialisation du détecteur MOG2
+2025-12-12 21:23:11,482 - detector.mog2 - INFO - detector.py:605 - _initialize() - Détecteur MOG2 initialisé
+2025-12-12 21:23:11,484 - detection_engine - INFO - detector.py:988 - __init__() - Moteur de détection initialisé avec mog2
+2025-12-12 21:23:11,486 - detection_engine - INFO - detector.py:989 - __init__() - Classes cibles: [2, 5, 7]
+2025-12-12 21:23:11,486 - detection_engine - INFO - detector.py:990 - __init__() - GPU: désactivé
+2025-12-12 21:23:11,488 - detection_engine - INFO - detector.py:991 - __init__() - Tracking: activé
+2025-12-12 21:23:11,489 - parking_supervisor - INFO - parking_supervisor.py:701 - _initialize_components() - Initialisation du suiveur d'occupation...
+2025-12-12 21:23:11,490 - occupancy_tracker - INFO - occupancy_tracker.py:501 - __init__() - Suiveur d'occupation initialisé avec 0 zones
+2025-12-12 21:23:11,491 - occupancy_tracker - INFO - occupancy_tracker.py:502 - __init__() - Méthode de suivi: centroid
+2025-12-12 21:23:11,491 - occupancy_tracker - INFO - occupancy_tracker.py:503 - __init__() - Détection mouvement: activée
+2025-12-12 21:23:11,492 - parking_supervisor - INFO - parking_supervisor.py:719 - _initialize_components() - Initialisation du vérificateur de sécurité...
+2025-12-12 21:23:11,493 - safety_checker - INFO - safety_check.py:773 - __init__() - Vérificateur de sécurité initialisé
+2025-12-12 21:23:11,494 - safety_checker - INFO - safety_check.py:774 - __init__() - Gilets: activé
+2025-12-12 21:23:11,494 - safety_checker - INFO - safety_check.py:775 - __init__() - Casques: activé
+2025-12-12 21:23:11,495 - safety_checker - INFO - safety_check.py:776 - __init__() - Chaussures: activé
+2025-12-12 21:23:11,496 - parking_supervisor - INFO - parking_supervisor.py:728 - _initialize_components() - Tous les composants initialisés
+2025-12-12 21:23:11,496 - parking_supervisor - INFO - parking_supervisor.py:736 - _initialize_zones() - Initialisation des zones de parking...
+2025-12-12 21:23:11,497 - parking_supervisor - INFO - parking_supervisor.py:784 - _initialize_zones() - 0 zones créées
+2025-12-12 21:23:11,498 - parking_supervisor - INFO - parking_supervisor.py:785 - _initialize_zones() - 0 places créées
+2025-12-12 21:23:11,499 - parking_supervisor - INFO - parking_supervisor.py:672 - __init__() - Superviseur de parking initialisé: Parking Centre-Ville
+2025-12-12 21:23:11,499 - parking_supervisor - INFO - parking_supervisor.py:673 - __init__() - Capacité: 100 places
+2025-12-12 21:23:11,502 - parking_supervisor - INFO - parking_supervisor.py:674 - __init__() - Niveaux: 1
+2025-12-12 21:23:11,504 - service_bridge - INFO - service_bridge.py:74 - link_core_parking_supervisor() - Parking supervisor linked to service bridge
+2025-12-12 21:23:11,505 - main - INFO - main.py:392 - _initialize_components() - Tous les composants initialisés
+2025-12-12 21:23:11,507 - main - INFO - main.py:448 - _setup_signal_handlers() - Gestionnaires de signaux configurés
+2025-12-12 21:23:11,508 - main - INFO - main.py:401 - _start_components() - Démarrage des composants...
+2025-12-12 21:23:11,560 - alert_manager - INFO - alert_manager.py:483 - _load_rules_from_db() - 0 règles chargées depuis la DB
+2025-12-12 21:23:11,562 - alert_manager - INFO - alert_manager.py:697 - _process_alerts_loop() - Démarrage du traitement des alertes
+2025-12-12 21:23:11,563 - alert_manager - INFO - alert_manager.py:1106 - _cleanup_loop() - Démarrage du nettoyage des alertes
+2025-12-12 21:23:11,563 - alert_manager - INFO - alert_manager.py:522 - start() - Gestionnaire d'alertes démarré
+2025-12-12 21:23:11,564 - camera_manager - INFO - camera_manager.py:1075 - start() - CameraManager started
+2025-12-12 21:23:11,566 - camera_manager - INFO - camera_manager.py:939 - start_monitoring() - Monitoring démarré (interval: 5.0s)
+2025-12-12 21:23:11,566 - camera_manager - INFO - camera_manager.py:1088 - _load_cameras_from_config() - Chargement de 0 caméras depuis la configuration
+2025-12-12 21:23:11,568 - video_stream_manager - INFO - video_stream.py:1371 - start() - VideoStreamManager started
+2025-12-12 21:23:11,570 - video_stream_manager - INFO - video_stream.py:1263 - start_monitoring() - Monitoring démarré (interval: 2.0s)
+2025-12-12 21:23:11,572 - detection_engine - INFO - detector.py:1176 - _processing_loop() - Démarrage de la boucle de traitement
+2025-12-12 21:23:11,573 - detection_engine - INFO - detector.py:1015 - start() - Moteur de détection démarré
+2025-12-12 21:23:11,575 - detection_engine - INFO - detector.py:1176 - _processing_loop() - Démarrage de la boucle de traitement
+2025-12-12 21:23:11,577 - detection_engine - INFO - detector.py:1015 - start() - Moteur de détection démarré
+2025-12-12 21:23:11,579 - occupancy_tracker - INFO - occupancy_tracker.py:548 - start() - Suiveur d'occupation démarré
+2025-12-12 21:23:11,581 - parking_supervisor - INFO - parking_supervisor.py:912 - _processing_loop() - Démarrage de la boucle de traitement
+2025-12-12 21:23:11,582 - parking_supervisor - INFO - parking_supervisor.py:885 - start() - Superviseur de parking démarré
+2025-12-12 21:23:11,583 - api_server - INFO - main.py:176 - start() - API Server started on 0.0.0.0:5000
+2025-12-12 21:23:11,583 - main - INFO - main.py:428 - _start_components() - API démarrée sur 0.0.0.0:5000
+2025-12-12 21:23:13,585 - main - INFO - main.py:433 - _start_components() - Tous les composants démarrés
+2025-12-12 21:23:13,588 - main - INFO - main.py:565 - _display_loop() - Démarrage de la boucle d'affichage
+2025-12-12 21:23:13,589 - main - INFO - main.py:553 - start_display_window() - Fenêtre d'affichage démarrée
+2025-12-12 21:23:13,592 - main - INFO - main.py:452 - _main_loop() - Démarrage de la boucle principale...
+2025-12-12 21:24:06,978 - main - INFO - main.py:443 - signal_handler() - Signal 2 reçu, arrêt propre en cours...
+2025-12-12 21:24:06,979 - main - INFO - main.py:703 - stop() - Arrêt du système en cours...
+2025-12-12 21:24:06,980 - api_server - INFO - main.py:185 - stop() - API Server stopped
+2025-12-12 21:24:06,980 - main - INFO - main.py:714 - stop() - API arrêtée
+2025-12-12 21:24:06,991 - main - INFO - main.py:604 - _display_loop() - Arrêt de la boucle d'affichage
+2025-12-12 21:24:11,584 - detection_engine - INFO - detector.py:1027 - stop() - Moteur de détection arrêté
+2025-12-12 21:24:16,722 - occupancy_tracker - INFO - occupancy_tracker.py:1013 - _save_history() - Historique sauvegardé: storage\history\occupancy_history.json
+2025-12-12 21:24:16,723 - occupancy_tracker - INFO - occupancy_tracker.py:563 - stop() - Suiveur d'occupation arrêté
+2025-12-12 21:24:16,729 - parking_supervisor - INFO - parking_supervisor.py:908 - stop() - Superviseur de parking arrêté
+2025-12-12 21:24:16,730 - main - INFO - main.py:719 - stop() - Supervision parking arrêtée
+2025-12-12 21:24:21,581 - detection_engine - INFO - detector.py:1027 - stop() - Moteur de détection arrêté
+2025-12-12 21:24:21,581 - main - INFO - main.py:724 - stop() - Moteur de détection arrêté
+2025-12-12 21:24:21,581 - video_stream_manager - INFO - video_stream.py:1381 - shutdown() - Arrêt du VideoStreamManager...
+2025-12-12 21:24:21,601 - video_stream_manager - INFO - video_stream.py:1271 - stop_monitoring() - Monitoring arrêté
+2025-12-12 21:24:21,602 - video_stream_manager - INFO - video_stream.py:1388 - shutdown() - VideoStreamManager arrêté
+2025-12-12 21:24:21,602 - main - INFO - main.py:729 - stop() - Gestionnaire de flux arrêté
+2025-12-12 21:24:21,603 - camera_manager - INFO - camera_manager.py:1106 - shutdown() - Arrêt du CameraManager...
+2025-12-12 21:24:23,607 - camera_manager - INFO - camera_manager.py:947 - stop_monitoring() - Monitoring arrêté
+2025-12-12 21:24:27,805 - camera_manager - INFO - camera_manager.py:1121 - shutdown() - CameraManager arrêté
+2025-12-12 21:24:27,808 - main - INFO - main.py:734 - stop() - Gestionnaire de caméras arrêté
+2025-12-12 21:24:33,347 - alert_manager - INFO - alert_manager.py:537 - stop() - Gestionnaire d'alertes arrêté
+2025-12-12 21:24:33,348 - main - INFO - main.py:739 - stop() - Gestionnaire d'alertes arrêté
+2025-12-12 21:24:42,389 - main - INFO - main.py:561 - stop_display_window() - Fenêtre d'affichage arrêtée
+2025-12-12 21:24:42,421 - config - INFO - config.py:492 - save() - Configuration sauvegardée avec succès
+2025-12-12 21:24:42,423 - main - INFO - main.py:766 - stop() - Configuration sauvegardée
+2025-12-12 21:24:42,424 - main - INFO - main.py:768 - stop() - Système arrêté avec succès
+2025-12-12 21:24:42,425 - main - INFO - main.py:693 - start() - Système arrêté proprement
+2025-12-12 21:25:10,403 - main - INFO - main.py:290 - _print_banner() - Initialisation du VideoSupervisionSystem v2.0.0
+2025-12-12 21:25:10,404 - main - INFO - main.py:295 - _load_configuration() - Chargement de la configuration...
+2025-12-12 21:25:10,442 - config - ERROR - config.py:385 - load() - Erreur lors du chargement de la configuration: could not determine a constructor for the tag 'tag:yaml.org,2002:python/object/apply:core.config.DetectionModel'
+  in "config\config.yaml", line 20, column 15
+2025-12-12 21:25:10,443 - config - INFO - config.py:504 - create_default_config() - Création de la configuration par défaut
+2025-12-12 21:25:10,462 - config - INFO - config.py:492 - save() - Configuration sauvegardée avec succès
+2025-12-12 21:25:10,465 - main - INFO - main.py:305 - _load_configuration() - Configuration chargée avec succès
+2025-12-12 21:25:10,466 - main - INFO - main.py:307 - _load_configuration() - Environnement: development
+2025-12-12 21:25:10,466 - main - INFO - main.py:308 - _load_configuration() - Caméras configurées: 1
+2025-12-12 21:25:10,467 - service_bridge - INFO - service_bridge.py:36 - __init__() - ServiceBridge initialized
+2025-12-12 21:25:10,468 - service_bridge - INFO - service_bridge.py:41 - link_core_system() - Core system linked to service bridge
+2025-12-12 21:25:10,468 - service_bridge - INFO - service_bridge.py:56 - link_core_alert_manager() - Alert manager linked to service bridge
+2025-12-12 21:25:10,469 - service_bridge - INFO - service_bridge.py:65 - link_core_detection_engine() - Detection engine linked to service bridge
+2025-12-12 21:25:10,470 - service_bridge - INFO - service_bridge.py:74 - link_core_parking_supervisor() - Parking supervisor linked to service bridge
+2025-12-12 21:25:10,470 - main - INFO - main.py:257 - __init__() - Service bridge initialized and linked to core system
+2025-12-12 21:25:10,471 - main - INFO - main.py:665 - start() - Démarrage du système de supervision vidéo...
+2025-12-12 21:25:10,472 - main - INFO - main.py:317 - _initialize_components() - Initialisation des composants...
+2025-12-12 21:25:10,476 - alert_manager - INFO - alert_manager.py:376 - _init_database() - Base de données initialisée: storage\database\alerts.db
+2025-12-12 21:25:10,477 - alert_manager - INFO - alert_manager.py:451 - _load_default_rules() - 5 règles chargées par défaut
+2025-12-12 21:25:10,478 - alert_manager - INFO - alert_manager.py:303 - __init__() - Gestionnaire d'alertes initialisé
+2025-12-12 21:25:10,478 - alert_manager - INFO - alert_manager.py:304 - __init__() -   - Email: désactivé
+2025-12-12 21:25:10,479 - alert_manager - INFO - alert_manager.py:305 - __init__() -   - Webhook: désactivé
+2025-12-12 21:25:10,479 - alert_manager - INFO - alert_manager.py:306 - __init__() -   - Logging: activé
+2025-12-12 21:25:10,480 - service_bridge - INFO - service_bridge.py:56 - link_core_alert_manager() - Alert manager linked to service bridge
+2025-12-12 21:25:10,481 - camera_manager - INFO - camera_manager.py:730 - __init__() - CameraManager initialisé (max_workers: 4)
+2025-12-12 21:25:11,477 - video_stream_manager - INFO - video_stream.py:1090 - __init__() - Décodeurs disponibles: ['software', 'nvidia', 'cuda']
+2025-12-12 21:25:11,478 - video_stream_manager - INFO - video_stream.py:1091 - __init__() - Décodeur recommandé: nvidia
+2025-12-12 21:25:11,478 - video_stream_manager - INFO - video_stream.py:1096 - __init__() - VideoStreamManager initialisé (max streams: 8)
+2025-12-12 21:25:11,479 - detector.mog2 - INFO - detector.py:592 - _initialize() - Initialisation du détecteur MOG2
+2025-12-12 21:25:11,480 - detector.mog2 - INFO - detector.py:605 - _initialize() - Détecteur MOG2 initialisé
+2025-12-12 21:25:11,481 - detection_engine - INFO - detector.py:988 - __init__() - Moteur de détection initialisé avec mog2
+2025-12-12 21:25:11,482 - detection_engine - INFO - detector.py:989 - __init__() - Classes cibles: [0]
+2025-12-12 21:25:11,483 - detection_engine - INFO - detector.py:990 - __init__() - GPU: désactivé
+2025-12-12 21:25:11,483 - detection_engine - INFO - detector.py:991 - __init__() - Tracking: désactivé
+2025-12-12 21:25:11,484 - service_bridge - INFO - service_bridge.py:65 - link_core_detection_engine() - Detection engine linked to service bridge
+2025-12-12 21:25:11,485 - license_plate_recognizer - INFO - parking_supervisor.py:396 - __init__() - Reconnaissance de plaques initialisée (mode simulation)
+2025-12-12 21:25:11,486 - parking_supervisor - INFO - parking_supervisor.py:680 - _initialize_components() - Initialisation du moteur de détection...
+2025-12-12 21:25:11,486 - detector.mog2 - INFO - detector.py:592 - _initialize() - Initialisation du détecteur MOG2
+2025-12-12 21:25:11,487 - detector.mog2 - INFO - detector.py:605 - _initialize() - Détecteur MOG2 initialisé
+2025-12-12 21:25:11,488 - detection_engine - INFO - detector.py:988 - __init__() - Moteur de détection initialisé avec mog2
+2025-12-12 21:25:11,488 - detection_engine - INFO - detector.py:989 - __init__() - Classes cibles: [2, 5, 7]
+2025-12-12 21:25:11,489 - detection_engine - INFO - detector.py:990 - __init__() - GPU: désactivé
+2025-12-12 21:25:11,489 - detection_engine - INFO - detector.py:991 - __init__() - Tracking: activé
+2025-12-12 21:25:11,490 - parking_supervisor - INFO - parking_supervisor.py:701 - _initialize_components() - Initialisation du suiveur d'occupation...
+2025-12-12 21:25:11,491 - occupancy_tracker - INFO - occupancy_tracker.py:501 - __init__() - Suiveur d'occupation initialisé avec 0 zones
+2025-12-12 21:25:11,491 - occupancy_tracker - INFO - occupancy_tracker.py:502 - __init__() - Méthode de suivi: centroid
+2025-12-12 21:25:11,492 - occupancy_tracker - INFO - occupancy_tracker.py:503 - __init__() - Détection mouvement: activée
+2025-12-12 21:25:11,492 - parking_supervisor - INFO - parking_supervisor.py:719 - _initialize_components() - Initialisation du vérificateur de sécurité...
+2025-12-12 21:25:11,493 - safety_checker - INFO - safety_check.py:773 - __init__() - Vérificateur de sécurité initialisé
+2025-12-12 21:25:11,494 - safety_checker - INFO - safety_check.py:774 - __init__() - Gilets: activé
+2025-12-12 21:25:11,494 - safety_checker - INFO - safety_check.py:775 - __init__() - Casques: activé
+2025-12-12 21:25:11,495 - safety_checker - INFO - safety_check.py:776 - __init__() - Chaussures: activé
+2025-12-12 21:25:11,495 - parking_supervisor - INFO - parking_supervisor.py:728 - _initialize_components() - Tous les composants initialisés
+2025-12-12 21:25:11,496 - parking_supervisor - INFO - parking_supervisor.py:736 - _initialize_zones() - Initialisation des zones de parking...
+2025-12-12 21:25:11,497 - parking_supervisor - INFO - parking_supervisor.py:784 - _initialize_zones() - 1 zones créées
+2025-12-12 21:25:11,498 - parking_supervisor - INFO - parking_supervisor.py:785 - _initialize_zones() - 0 places créées
+2025-12-12 21:25:11,500 - parking_supervisor - INFO - parking_supervisor.py:829 - _load_data() - Données historiques chargées
+2025-12-12 21:25:11,501 - parking_supervisor - INFO - parking_supervisor.py:672 - __init__() - Superviseur de parking initialisé: Parking Centre-Ville
+2025-12-12 21:25:11,502 - parking_supervisor - INFO - parking_supervisor.py:673 - __init__() - Capacité: 100 places
+2025-12-12 21:25:11,502 - parking_supervisor - INFO - parking_supervisor.py:674 - __init__() - Niveaux: 1
+2025-12-12 21:25:11,503 - service_bridge - INFO - service_bridge.py:74 - link_core_parking_supervisor() - Parking supervisor linked to service bridge
+2025-12-12 21:25:11,503 - main - INFO - main.py:392 - _initialize_components() - Tous les composants initialisés
+2025-12-12 21:25:11,504 - main - INFO - main.py:448 - _setup_signal_handlers() - Gestionnaires de signaux configurés
+2025-12-12 21:25:11,505 - main - INFO - main.py:401 - _start_components() - Démarrage des composants...
+2025-12-12 21:25:11,575 - alert_manager - INFO - alert_manager.py:483 - _load_rules_from_db() - 0 règles chargées depuis la DB
+2025-12-12 21:25:11,576 - alert_manager - INFO - alert_manager.py:697 - _process_alerts_loop() - Démarrage du traitement des alertes
+2025-12-12 21:25:11,578 - alert_manager - INFO - alert_manager.py:1106 - _cleanup_loop() - Démarrage du nettoyage des alertes
+2025-12-12 21:25:11,578 - alert_manager - INFO - alert_manager.py:522 - start() - Gestionnaire d'alertes démarré
+2025-12-12 21:25:11,579 - camera_manager - INFO - camera_manager.py:1075 - start() - CameraManager started
+2025-12-12 21:25:11,581 - camera_manager - INFO - camera_manager.py:939 - start_monitoring() - Monitoring démarré (interval: 5.0s)
+2025-12-12 21:25:11,582 - camera_manager - INFO - camera_manager.py:1090 - _load_cameras_from_config() - Chargement de 1 caméras depuis la configuration
+2025-12-12 21:25:11,583 - camera_manager - ERROR - camera_manager.py:1126 - _load_cameras_from_config() - Erreur lors du chargement des caméras depuis la configuration: CameraConfig.__init__() got an unexpected keyword argument 'enabled'
+2025-12-12 21:25:11,584 - main - ERROR - main.py:436 - _start_components() - Erreur lors du démarrage: name 'traceback' is not defined
+2025-12-12 21:25:11,588 - main - ERROR - main.py:437 - _start_components() - Traceback (most recent call last):
+  File "s:\ANAC\video\camera_manager.py", line 1096, in _load_cameras_from_config
+    video_config = CameraConfig(
+                   ^^^^^^^^^^^^^
+TypeError: CameraConfig.__init__() got an unexpected keyword argument 'enabled'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "s:\ANAC\core\main.py", line 414, in _start_components
+    self.camera_manager.start()
+  File "s:\ANAC\video\camera_manager.py", line 1082, in start
+    self._load_cameras_from_config()
+  File "s:\ANAC\video\camera_manager.py", line 1127, in _load_cameras_from_config
+    self.logger.error(traceback.format_exc())
+                      ^^^^^^^^^
+NameError: name 'traceback' is not defined
+
+2025-12-12 21:25:11,589 - main - ERROR - main.py:696 - start() - Erreur critique lors du démarrage: name 'traceback' is not defined
+2025-12-12 21:25:11,592 - main - ERROR - main.py:697 - start() - Traceback (most recent call last):
+  File "s:\ANAC\video\camera_manager.py", line 1096, in _load_cameras_from_config
+    video_config = CameraConfig(
+                   ^^^^^^^^^^^^^
+TypeError: CameraConfig.__init__() got an unexpected keyword argument 'enabled'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "s:\ANAC\core\main.py", line 678, in start
+    self._start_components()
+  File "s:\ANAC\core\main.py", line 414, in _start_components
+    self.camera_manager.start()
+  File "s:\ANAC\video\camera_manager.py", line 1082, in start
+    self._load_cameras_from_config()
+  File "s:\ANAC\video\camera_manager.py", line 1127, in _load_cameras_from_config
+    self.logger.error(traceback.format_exc())
+                      ^^^^^^^^^
+NameError: name 'traceback' is not defined
+
+2025-12-12 21:25:11,593 - main - INFO - main.py:703 - stop() - Arrêt du système en cours...
+2025-12-12 21:25:11,594 - api_server - INFO - main.py:185 - stop() - API Server stopped
+2025-12-12 21:25:11,594 - main - INFO - main.py:714 - stop() - API arrêtée
+2025-12-12 21:25:11,595 - detection_engine - INFO - detector.py:1027 - stop() - Moteur de détection arrêté
+2025-12-12 21:25:11,600 - occupancy_tracker - INFO - occupancy_tracker.py:1013 - _save_history() - Historique sauvegardé: storage\history\occupancy_history.json
+2025-12-12 21:25:11,601 - occupancy_tracker - INFO - occupancy_tracker.py:563 - stop() - Suiveur d'occupation arrêté
+2025-12-12 21:25:11,603 - parking_supervisor - INFO - parking_supervisor.py:908 - stop() - Superviseur de parking arrêté
+2025-12-12 21:25:11,605 - main - INFO - main.py:719 - stop() - Supervision parking arrêtée
+2025-12-12 21:25:11,605 - detection_engine - INFO - detector.py:1027 - stop() - Moteur de détection arrêté
+2025-12-12 21:25:11,605 - main - INFO - main.py:724 - stop() - Moteur de détection arrêté
+2025-12-12 21:25:11,606 - video_stream_manager - INFO - video_stream.py:1381 - shutdown() - Arrêt du VideoStreamManager...
+2025-12-12 21:25:11,607 - video_stream_manager - INFO - video_stream.py:1271 - stop_monitoring() - Monitoring arrêté
+2025-12-12 21:25:11,607 - video_stream_manager - INFO - video_stream.py:1388 - shutdown() - VideoStreamManager arrêté
+2025-12-12 21:25:11,608 - main - INFO - main.py:729 - stop() - Gestionnaire de flux arrêté
+2025-12-12 21:25:11,609 - camera_manager - INFO - camera_manager.py:1135 - shutdown() - Arrêt du CameraManager...
+2025-12-12 21:25:13,612 - camera_manager - INFO - camera_manager.py:947 - stop_monitoring() - Monitoring arrêté
+2025-12-12 21:25:21,576 - camera_manager - INFO - camera_manager.py:1150 - shutdown() - CameraManager arrêté
+2025-12-12 21:25:21,578 - main - INFO - main.py:734 - stop() - Gestionnaire de caméras arrêté
+2025-12-12 21:25:26,677 - alert_manager - INFO - alert_manager.py:537 - stop() - Gestionnaire d'alertes arrêté
+2025-12-12 21:25:26,681 - main - INFO - main.py:739 - stop() - Gestionnaire d'alertes arrêté
+2025-12-12 21:25:41,765 - main - INFO - main.py:561 - stop_display_window() - Fenêtre d'affichage arrêtée
+2025-12-12 21:25:41,768 - config - ERROR - config.py:496 - save() - Erreur lors de la sauvegarde: [WinError 183] Impossible de créer un fichier déjà existant: 'config\\config.yaml' -> 'config\\config.backup.yaml'
+2025-12-12 21:25:41,770 - main - ERROR - main.py:771 - stop() - Erreur lors de l'arrêt: [WinError 183] Impossible de créer un fichier déjà existant: 'config\\config.backup.yaml' -> 'config\\config.yaml'
+2025-12-12 21:26:11,299 - main - INFO - main.py:290 - _print_banner() - Initialisation du VideoSupervisionSystem v2.0.0
+2025-12-12 21:26:11,300 - main - INFO - main.py:295 - _load_configuration() - Chargement de la configuration...
+2025-12-12 21:26:11,342 - config - ERROR - config.py:385 - load() - Erreur lors du chargement de la configuration: could not determine a constructor for the tag 'tag:yaml.org,2002:python/object/apply:core.config.DetectionModel'
+  in "config\config.yaml", line 20, column 15
+2025-12-12 21:26:11,342 - config - INFO - config.py:504 - create_default_config() - Création de la configuration par défaut
+2025-12-12 21:26:11,344 - config - ERROR - config.py:496 - save() - Erreur lors de la sauvegarde: [WinError 183] Impossible de créer un fichier déjà existant: 'config\\config.yaml' -> 'config\\config.backup.yaml'
+2025-12-12 21:26:11,345 - main - ERROR - main.py:311 - _load_configuration() - Erreur lors du chargement de la configuration: [WinError 183] Impossible de créer un fichier déjà existant: 'config\\config.backup.yaml' -> 'config\\config.yaml'
+2025-12-12 21:26:11,457 - main - ERROR - main.py:312 - _load_configuration() - Traceback (most recent call last):
+  File "s:\ANAC\core\config.py", line 370, in load
+    yaml_config = yaml.safe_load(f) or {}
+                  ^^^^^^^^^^^^^^^^^
+  File "C:\Users\stan5\AppData\Local\Programs\Python\Python311\Lib\site-packages\yaml\__init__.py", line 125, in safe_load
+    return load(stream, SafeLoader)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\stan5\AppData\Local\Programs\Python\Python311\Lib\site-packages\yaml\__init__.py", line 81, in load
+    return loader.get_single_data()
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\stan5\AppData\Local\Programs\Python\Python311\Lib\site-packages\yaml\constructor.py", line 51, in get_single_data
+    return self.construct_document(node)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\stan5\AppData\Local\Programs\Python\Python311\Lib\site-packages\yaml\constructor.py", line 60, in construct_document
+    for dummy in generator:
+  File "C:\Users\stan5\AppData\Local\Programs\Python\Python311\Lib\site-packages\yaml\constructor.py", line 413, in construct_yaml_map
+    value = self.construct_mapping(node)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\stan5\AppData\Local\Programs\Python\Python311\Lib\site-packages\yaml\constructor.py", line 218, in construct_mapping
+    return super().construct_mapping(node, deep=deep)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\stan5\AppData\Local\Programs\Python\Python311\Lib\site-packages\yaml\constructor.py", line 143, in construct_mapping
+    value = self.construct_object(value_node, deep=deep)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\stan5\AppData\Local\Programs\Python\Python311\Lib\site-packages\yaml\constructor.py", line 100, in construct_object
+    data = constructor(self, node)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\stan5\AppData\Local\Programs\Python\Python311\Lib\site-packages\yaml\constructor.py", line 427, in construct_undefined
+    raise ConstructorError(None, None,
+yaml.constructor.ConstructorError: could not determine a constructor for the tag 'tag:yaml.org,2002:python/object/apply:core.config.DetectionModel'
+  in "config\config.yaml", line 20, column 15
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "s:\ANAC\core\config.py", line 468, in save
+    self.main_config_file.rename(self.backup_config_file)
+  File "C:\Users\stan5\AppData\Local\Programs\Python\Python311\Lib\pathlib.py", line 1175, in rename
+    os.rename(self, target)
+FileExistsError: [WinError 183] Impossible de créer un fichier déjà existant: 'config\\config.yaml' -> 'config\\config.backup.yaml'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "s:\ANAC\core\main.py", line 296, in _load_configuration
+    self.config = get_config(self.config_dir)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "s:\ANAC\core\config.py", line 640, in get_config
+    _config_instance = ConfigManager(config_dir)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "s:\ANAC\core\config.py", line 347, in __init__
+    self.load()
+  File "s:\ANAC\core\config.py", line 386, in load
+    self.create_default_config()
+  File "s:\ANAC\core\config.py", line 529, in create_default_config
+    self.save()
+  File "s:\ANAC\core\config.py", line 499, in save
+    self.backup_config_file.rename(self.main_config_file)
+  File "C:\Users\stan5\AppData\Local\Programs\Python\Python311\Lib\pathlib.py", line 1175, in rename
+    os.rename(self, target)
+FileExistsError: [WinError 183] Impossible de créer un fichier déjà existant: 'config\\config.backup.yaml' -> 'config\\config.yaml'
+
+2025-12-12 21:58:44,622 - camera_manager - INFO - camera_manager.py:752 - __init__() - CameraManager initialisé (max_workers: 2)
+2025-12-12 21:58:44,665 - camera_manager - INFO - camera_manager.py:781 - add_camera() - Ajout caméra: Test Camera (webcam)
+2025-12-12 21:58:44,665 - root - ERROR - camera_manager.py:68 - wrapper() - Erreur dans add_camera: name 'deque' is not defined
+2025-12-12 22:07:43,227 - camera_manager - INFO - camera_manager.py:752 - __init__() - CameraManager initialisé (max_workers: 2)
+2025-12-12 22:07:43,264 - camera_manager - INFO - camera_manager.py:781 - add_camera() - Ajout caméra: Test Camera (webcam)
+2025-12-12 22:07:43,265 - root - ERROR - camera_manager.py:68 - wrapper() - Erreur dans add_camera: name 'deque' is not defined

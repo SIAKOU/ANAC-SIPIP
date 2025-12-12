@@ -1,0 +1,1 @@
+# Cameras pages package for the frontend

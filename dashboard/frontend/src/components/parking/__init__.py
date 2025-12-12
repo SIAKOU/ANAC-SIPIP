@@ -1,0 +1,1 @@
+# Parking components package for the frontend

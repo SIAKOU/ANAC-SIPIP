@@ -1,0 +1,219 @@
+# 🎯 Video Supervision System - Requirements
+# Version: 2.0.0
+
+# ============================================
+# CORE & SYSTEM
+# ============================================
+# Python version requirement: >=3.8,<3.12
+# (This is a requirement for the environment, not a package to install)
+
+# ============================================
+# VIDEO PROCESSING & COMPUTER VISION
+# ============================================
+
+# OpenCV avec support complet
+opencv-python==4.8.1.78
+opencv-contrib-python==4.8.1.78  # Modules additionnels
+
+# Accélération GPU (optionnel)
+# opencv-python-headless==4.8.1.78  # Pour serveur headless
+
+# Traitement vidéo avancé
+imageio==2.31.6
+imageio-ffmpeg==0.4.9
+Pillow==10.0.1  # PIL pour traitement d'images (using compatible version)
+scikit-image==0.22.0  # Algorithmes avancés
+
+# ============================================
+# IA & DEEP LEARNING
+# ============================================
+
+# PyTorch (choisir selon ton hardware)
+# Pour CPU uniquement
+torch==2.1.0
+torchvision==0.16.0
+torchaudio==2.1.0
+
+# Pour CUDA 11.8 (GPU NVIDIA)
+# torch==2.1.0+cu118 --extra-index-url https://download.pytorch.org/whl/cu118
+# torchvision==0.16.0+cu118 --extra-index-url https://download.pytorch.org/whl/cu118
+# torchaudio==2.1.0+cu118 --extra-index-url https://download.pytorch.org/whl/cu118
+
+# Ultralytics YOLOv8
+ultralytics==8.0.196
+onnx==1.15.0
+onnxruntime==1.16.3  # Inférence optimisée
+# onnxruntime-gpu==1.16.3  # Version GPU
+
+# TensorFlow (optionnel pour certains modèles)
+# tensorflow==2.14.0
+# tensorflow-gpu==2.14.0  # Version GPU
+
+# ============================================
+# WEB & API
+# ============================================
+
+# API REST
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+httpx==0.25.1
+requests==2.31.0
+aiofiles==23.2.1
+
+# Dashboard Web (optionnel)
+streamlit==1.28.1  # Dashboard interactif
+# gradio==4.8.0  # Interface UI alternative
+
+# ============================================
+# DATABASE & STORAGE
+# ============================================
+
+# Base de données
+sqlalchemy==1.4.42  # Compatible version with databases
+alembic==1.12.1
+databases[postgresql]==0.8.0  # Pour PostgreSQL
+# databases[mysql]==0.8.0  # Pour MySQL
+# aioredis==2.0.1  # Cache Redis
+
+# ORM
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# ============================================
+# UTILITIES & HELPERS
+# ============================================
+
+# Configuration
+pyyaml==6.0.1
+python-dotenv==1.0.0
+toml==0.10.2
+
+# Logging & Monitoring
+loguru==0.7.2
+rich==13.7.0  # Terminal riche avec couleurs
+structlog==23.2.0
+
+# Système & Performance
+psutil==5.9.6
+python-dateutil==2.8.2
+pytz==2023.3.post1
+tzdata==2023.3  # Timezone database
+
+# Fichiers & Formats
+numpy==1.24.4
+pandas==2.1.3
+openpyxl==3.1.2  # Excel support
+python-json-logger==2.0.7
+
+# ============================================
+# ALERTING & NOTIFICATIONS
+# ============================================
+
+# Email
+# email-validator==2.1.0
+premailer==3.10.0  # Templates HTML email
+
+# Webhooks
+websockets==12.0
+aiohttp==3.9.1
+
+# Télégram (optionnel)
+# python-telegram-bot==20.6
+
+# Slack (optionnel)
+# slack-sdk==3.23.0
+
+# ============================================
+# NETWORK & CAMERA PROTOCOLS
+# ============================================
+
+# RTSP / RTMP
+ffmpeg-python==0.2.0
+# pyav==12.0.0  # Bindings FFmpeg (commented out due to compatibility issues)
+
+# ONVIF (caméras IP)
+# onvif-zeep==1.2.0
+# zeep==4.2.1
+
+# Network utilities
+netifaces==0.11.0
+scapy==2.5.0
+
+# ============================================
+# PARKING SPECIFIC
+# ============================================
+
+# Géométrie & Calculs
+shapely==2.0.2
+geopy==2.4.0
+
+# Tracking
+filterpy==1.4.5  # Filtres Kalman
+scipy==1.11.4  # Calculs scientifiques
+
+# ============================================
+# DEVELOPMENT & TESTING
+# ============================================
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+
+# Code Quality
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.0
+isort==5.12.0
+pre-commit==3.5.0
+
+# Documentation
+mkdocs==1.5.3
+mkdocs-material==9.4.6
+mkdocstrings[python]==0.23.0
+
+# ============================================
+# SECURITY
+# ============================================
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+cryptography==41.0.7
+bcrypt==4.1.2
+
+# SSL/TLS
+certifi==2023.11.17
+pyopenssl==23.2.0
+
+# ============================================
+# OPTIONAL & ADVANCED
+# ============================================
+
+# Google Gemini AI (analyse avancée)
+google-generativeai==0.3.0
+
+# MQTT (IoT integration)
+# paho-mqtt==1.6.1
+
+# Serial communication (pour barrières)
+pyserial==3.5
+
+# OCR (reconnaissance texte)
+pytesseract==0.3.10
+easyocr==1.7.1
+
+# ============================================
+# PLATFORM SPECIFIC
+# ============================================
+
+# Pour Windows
+# pywin32==306  # API Windows
+
+# Pour Linux
+# python-systemd==235  # Integration systemd
+
+# Pour Docker
+# docker==6.1.3

@@ -1,0 +1,43 @@
+{
+  "generated_at": "2025-12-11T12:18:36.712044",
+  "summary": {
+    "total_cameras": 1,
+    "successful": 1,
+    "failed": 0,
+    "success_rate": 1.0,
+    "average_fps": 32.39994005595807,
+    "average_quality": 100.0
+  },
+  "cameras": {
+    "ibrahim": {
+      "camera_id": "ibrahim",
+      "camera_name": "mobile",
+      "source": "rtsp://10.0.2.184:8080/h264_ulaw.sdp",
+      "timestamp": "2025-12-11T12:18:27.302164",
+      "success": true,
+      "error": null,
+      "properties": {
+        "frame_width": 1920.0,
+        "frame_height": 1080.0,
+        "fps": 90000.0,
+        "brightness": 0.0,
+        "contrast": 0.0,
+        "saturation": 0.0,
+        "hue": 0.0,
+        "gain": 0.0,
+        "exposure": 0.0,
+        "auto_exposure": 0.0,
+        "autofocus": 0.0
+      },
+      "frames_received": 30,
+      "test_duration": 9.406877040863037,
+      "fps": 32.39994005595807,
+      "resolution": "1920x1080",
+      "connection_time": 8.462653875350952,
+      "quality_score": 100
+    }
+  },
+  "recommendations": [
+    "✅ Toutes les caméras sont correctement configurées."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "parking_id": "parking_001",
+  "last_saved": 1765574711.6027,
+  "transactions": {},
+  "daily_stats": {
+    "date": "2025-12-12",
+    "total_vehicles": 0,
+    "current_occupancy": 0,
+    "total_revenue": 0.0,
+    "incidents_count": 0,
+    "avg_duration": 0.0
+  },
+  "parking_spots": {}
+}

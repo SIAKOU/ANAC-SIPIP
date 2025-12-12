@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "last_updated": "2025-12-12T21:13:01.001018",
+  "cameras": [
+    {
+      "id": "ibrahim",
+      "name": "mobile",
+      "type": "rtsp",
+      "url": "rtsp://10.0.2.184:8080/h264_ulaw.sdp",
+      "username": "ibrahim",
+      "location": "mobile",
+      "fps": 30.0,
+      "priority": 99,
+      "tags": [
+        "test"
+      ],
+      "enabled": true,
+      "created_at": "2025-12-11T12:07:36.731893",
+      "last_tested": "2025-12-12T19:02:58.952553",
+      "status": "offline",
+      "updated_at": "2025-12-12T19:05:04.122514",
+      "test_result": {
+        "camera_id": "ibrahim",
+        "camera_name": "mobile",
+        "source": "rtsp://10.0.2.184:8080/h264_ulaw.sdp",
+        "timestamp": "2025-12-12T19:02:58.952553",
+        "success": false,
+        "error": "Impossible d'ouvrir le flux",
+        "properties": {},
+        "frames_received": 0,
+        "test_duration": 0,
+        "fps": 0,
+        "resolution": null,
+        "connection_time": 0,
+        "quality_score": 0
+      }
+    }
+  ]
+}

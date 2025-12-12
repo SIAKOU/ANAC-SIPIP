@@ -1,0 +1,1 @@
+# Chatbot components package for the frontend

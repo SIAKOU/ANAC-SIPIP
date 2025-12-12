@@ -1,0 +1,1 @@
+# Camera components package for the frontend

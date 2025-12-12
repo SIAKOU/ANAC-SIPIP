@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "last_updated": "2025-12-11T12:31:53.441403",
+  "cameras": [
+    {
+      "id": "parking-entrance",
+      "name": "Entrée Parking",
+      "type": "rtsp",
+      "url": "rtsp://admin:password@192.168.1.100:554/stream1",
+      "username": "admin",
+      "password": "password",
+      "location": "Entrée principale",
+      "fps": 15.0,
+      "priority": 1,
+      "enabled": true,
+      "tags": [
+        "parking",
+        "entrance",
+        "security"
+      ]
+    },
+    {
+      "id": "parking-zone-a",
+      "name": "Zone A - Places handicapées",
+      "type": "rtsp",
+      "url": "rtsp://192.168.1.101:554/stream",
+      "location": "Zone A",
+      "fps": 10.0,
+      "priority": 2,
+      "enabled": true,
+      "tags": [
+        "parking",
+        "zone_a",
+        "disabled"
+      ]
+    },
+    {
+      "id": "security-office",
+      "name": "Bureau de sécurité",
+      "type": "usb",
+      "url": "0",
+      "location": "Bureau sécurité",
+      "fps": 20.0,
+      "priority": 3,
+      "enabled": true,
+      "tags": [
+        "indoor",
+        "security",
+        "office"
+      ]
+    }
+  ]
+}

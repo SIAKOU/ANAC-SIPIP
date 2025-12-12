@@ -1,0 +1,6 @@
+2025-12-11 12:30:19,714 - system_manager - INFO - Initialisation VideoSupervisionSystem v2.0.0
+2025-12-11 12:30:19,714 - system_manager - INFO - Démarrage du système de supervision...
+2025-12-11 12:30:19,716 - system_manager - INFO - Vérification de la configuration...
+2025-12-11 12:30:19,717 - system_manager - ERROR - Fichiers de configuration manquants: config.yaml
+2025-12-11 12:30:19,719 - system_manager - INFO - Utilisez 'python setup_cameras.py' pour configurer les caméras
+2025-12-11 12:30:19,720 - system_manager - ERROR - Échec vérification configuration

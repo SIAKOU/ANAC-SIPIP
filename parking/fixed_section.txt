@@ -1,0 +1,17 @@
+            # Suiveur d'occupation
+            self.logger.info("Initialisation du suiveur d'occupation...")
+            # Convert dict to OccupancyConfig
+            if isinstance(self.config.occupancy_config, dict):
+                # Convert tracking_method string to enum if needed
+                occupancy_dict = self.config.occupancy_config.copy()
+                if 'tracking_method' in occupancy_dict and isinstance(occupancy_dict['tracking_method'], str):
+                    from parking.occupancy_tracker import TrackingMethod
+                    occupancy_dict['tracking_method'] = TrackingMethod(occupancy_dict['tracking_method'])
+                occupancy_config = OccupancyConfig(**occupancy_dict)
+            else:
+                occupancy_config = self.config.occupancy_config
+                
+            self.occupancy_tracker = OccupancyTracker(
+                occupancy_config,
+                alert_callback=self._handle_occupancy_alert
+            )

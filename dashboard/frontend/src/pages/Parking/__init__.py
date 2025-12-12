@@ -1,0 +1,1 @@
+# Parking pages package for the frontend

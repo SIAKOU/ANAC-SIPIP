@@ -1,0 +1,136 @@
+{
+  "intents": {
+    "greeting": {
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "greetings"
+      ],
+      "priority": 1
+    },
+    "goodbye": {
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "farewell",
+        "later",
+        "catch you later"
+      ],
+      "priority": 1
+    },
+    "help": {
+      "patterns": [
+        "help",
+        "assist",
+        "support",
+        "what can you do",
+        "how do i",
+        "i need help",
+        "can you help",
+        "help me"
+      ],
+      "priority": 2
+    },
+    "camera_status": {
+      "patterns": [
+        "camera",
+        "cameras",
+        "video feed",
+        "stream",
+        "live feed",
+        "camera status",
+        "feed status",
+        "is camera working",
+        "check camera"
+      ],
+      "priority": 3
+    },
+    "alert_status": {
+      "patterns": [
+        "alert",
+        "warning",
+        "issue",
+        "problem",
+        "notification",
+        "active alerts",
+        "current alerts",
+        "any alerts",
+        "check alerts"
+      ],
+      "priority": 3
+    },
+    "parking_occupancy": {
+      "patterns": [
+        "parking",
+        "spot",
+        "car",
+        "vehicle",
+        "space",
+        "occupancy",
+        "parking status",
+        "available spaces",
+        "full parking",
+        "empty spots"
+      ],
+      "priority": 3
+    },
+    "system_metrics": {
+      "patterns": [
+        "system",
+        "performance",
+        "cpu",
+        "memory",
+        "disk",
+        "usage",
+        "system status",
+        "resources",
+        "load",
+        "utilization"
+      ],
+      "priority": 3
+    },
+    "detection_stats": {
+      "patterns": [
+        "detection",
+        "object",
+        "person",
+        "car",
+        "analytics",
+        "detection stats",
+        "detected objects",
+        "tracking",
+        "ai detection"
+      ],
+      "priority": 3
+    },
+    "report_generation": {
+      "patterns": [
+        "report",
+        "generate",
+        "create",
+        "export",
+        "download",
+        "make report",
+        "create report",
+        "export data"
+      ],
+      "priority": 2
+    },
+    "system_restart": {
+      "patterns": [
+        "restart",
+        "reboot",
+        "reset",
+        "turn off",
+        "turn on",
+        "power cycle"
+      ],
+      "priority": 4
+    }
+  }
+}

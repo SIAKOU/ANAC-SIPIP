@@ -1,0 +1,91 @@
+{
+  "parking_id": "parking_001",
+  "last_saved": 1765577392.6336014,
+  "transactions": {},
+  "daily_stats": {
+    "date": "2025-12-12",
+    "total_vehicles": 0,
+    "current_occupancy": 2,
+    "total_revenue": 0.0,
+    "incidents_count": 0,
+    "avg_duration": 0.0
+  },
+  "parking_spots": {
+    "spot_a_01": {
+      "id": "spot_a_01",
+      "zone_id": "zone_a",
+      "spot_number": "A01",
+      "spot_type": "regular",
+      "status": "parked",
+      "vehicle_id": null,
+      "vehicle_type": null,
+      "license_plate": null,
+      "entry_time": null,
+      "exit_time": null,
+      "duration": 0.0,
+      "paid": false,
+      "payment_amount": 0.0,
+      "metadata": {},
+      "polygon": [
+        [
+          100,
+          100
+        ],
+        [
+          160,
+          100
+        ],
+        [
+          160,
+          220
+        ],
+        [
+          100,
+          220
+        ]
+      ],
+      "center": [
+        130,
+        160
+      ]
+    },
+    "spot_a_02": {
+      "id": "spot_a_02",
+      "zone_id": "zone_a",
+      "spot_number": "A02",
+      "spot_type": "regular",
+      "status": "parked",
+      "vehicle_id": null,
+      "vehicle_type": null,
+      "license_plate": null,
+      "entry_time": null,
+      "exit_time": null,
+      "duration": 0.0,
+      "paid": false,
+      "payment_amount": 0.0,
+      "metadata": {},
+      "polygon": [
+        [
+          180,
+          100
+        ],
+        [
+          240,
+          100
+        ],
+        [
+          240,
+          220
+        ],
+        [
+          180,
+          220
+        ]
+      ],
+      "center": [
+        210,
+        160
+      ]
+    }
+  }
+}

@@ -1,0 +1,3 @@
+2025-12-10 10:06:02,552 INFO Starting Video Supervision Dashboard Backend
+2025-12-10 10:06:02,570 INFO Database initialized
+2025-12-10 10:06:02,570 INFO API Documentation available at http://localhost:8000/api/docs

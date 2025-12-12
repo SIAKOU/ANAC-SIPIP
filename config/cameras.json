@@ -1,0 +1,21 @@
+{
+  "cameras": [
+    {
+      "id": "parking-entrance",
+      "name": "Entrée Parking",
+      "type": "rtsp",
+      "url": "rtsp://admin:password@192.168.1.100:554/stream1",
+      "location": "Entrée principale",
+      "enabled": true,
+      "priority": 1,
+      "fps": 2.0,
+      "width": 1920,
+      "height": 1080,
+      "username": null,
+      "password": null,
+      "zones": [],
+      "roi": null,
+      "tags": []
+    }
+  ]
+}

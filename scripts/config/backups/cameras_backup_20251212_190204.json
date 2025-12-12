@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "last_updated": "2025-12-11T12:18:36.710043",
+  "cameras": [
+    {
+      "id": "ibrahim",
+      "name": "mobile",
+      "type": "rtsp",
+      "url": "rtsp://10.0.2.184:8080/h264_ulaw.sdp",
+      "username": "ibrahim",
+      "location": "mobile",
+      "fps": 30.0,
+      "priority": 99,
+      "tags": [
+        "test"
+      ],
+      "enabled": true,
+      "created_at": "2025-12-11T12:07:36.731893",
+      "last_tested": "2025-12-11T12:18:27.302164",
+      "status": "online",
+      "updated_at": "2025-12-11T12:18:36.710043",
+      "test_result": {
+        "camera_id": "ibrahim",
+        "camera_name": "mobile",
+        "source": "rtsp://10.0.2.184:8080/h264_ulaw.sdp",
+        "timestamp": "2025-12-11T12:18:27.302164",
+        "success": true,
+        "error": null,
+        "properties": {
+          "frame_width": 1920.0,
+          "frame_height": 1080.0,
+          "fps": 90000.0,
+          "brightness": 0.0,
+          "contrast": 0.0,
+          "saturation": 0.0,
+          "hue": 0.0,
+          "gain": 0.0,
+          "exposure": 0.0,
+          "auto_exposure": 0.0,
+          "autofocus": 0.0
+        },
+        "frames_received": 30,
+        "test_duration": 9.406877040863037,
+        "fps": 32.39994005595807,
+        "resolution": "1920x1080",
+        "connection_time": 8.462653875350952,
+        "quality_score": 100
+      }
+    }
+  ]
+}

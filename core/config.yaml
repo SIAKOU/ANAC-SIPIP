@@ -1,0 +1,79 @@
+# config/config.yaml - Configuration principale
+version: "2.0.0"
+
+system:
+  environment: "development"
+  log_level: "INFO"
+  log_file: "./logs/system.log"
+  max_log_size_mb: 100
+  log_backup_count: 5
+  storage_path: "./storage"
+  database_path: "./storage/database/supervision.db"
+  backup_interval: 3600
+  api_enabled: true
+  api_host: "0.0.0.0"
+  api_port: 5000
+  cors_origins:
+    - "http://localhost:3000"
+    - "http://localhost:5000"
+  max_workers: 4
+  thread_pool_size: 8
+
+detection:
+  model_type: "mog2"
+  model_path: ""
+  confidence_threshold: 0.25
+  iou_threshold: 0.45
+  frame_skip: 2
+  min_contour_area: 700
+  resize_width: 640
+  resize_height: 360
+  use_gpu: false
+  gpu_id: 0
+  target_classes:
+    - 0  # Personnes
+  safety_check_enabled: true
+  safety_vest_class: -1
+  safety_vest_color_hsv:
+    - [[20, 100, 100], [30, 255, 255]]
+    - [[0, 100, 100], [10, 255, 255]]
+
+parking:
+  zones: []
+  max_capacity: 100
+  alert_threshold: 0.8
+  tracking_enabled: true
+  max_track_age: 30
+  min_track_hits: 3
+
+video:
+  codec: "mp4v"
+  output_fps: 20.0
+  buffer_size: 512
+  max_retries: 3
+  reconnect_delay: 5
+  timeout: 30
+  quality: 85
+  recording_enabled: true
+  recording_duration: 600
+  snapshot_on_alert: true
+
+alerts:
+  email_enabled: false
+  smtp_server: "smtp.gmail.com"
+  smtp_port: 587
+  sender_email: ""
+  sender_password: ""
+  recipients: []
+  webhook_enabled: false
+  webhook_url: ""
+  log_enabled: true
+  log_file: "./logs/alerts.log"
+  cooldown_period: 30
+
+ai:
+  gemini_enabled: false
+  gemini_api_key: ""
+  gemini_model: "gemini-pro-vision"
+  gemini_temperature: 0.4
+  gemini_max_tokens: 4096

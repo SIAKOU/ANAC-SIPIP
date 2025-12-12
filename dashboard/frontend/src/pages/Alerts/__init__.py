@@ -1,0 +1,1 @@
+# Alerts pages package for the frontend

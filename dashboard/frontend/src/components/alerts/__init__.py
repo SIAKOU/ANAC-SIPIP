@@ -1,0 +1,1 @@
+# Alert components package for the frontend

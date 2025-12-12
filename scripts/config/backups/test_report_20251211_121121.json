@@ -1,0 +1,43 @@
+{
+  "generated_at": "2025-12-11T12:11:21.445409",
+  "summary": {
+    "total_cameras": 1,
+    "successful": 0,
+    "failed": 1,
+    "success_rate": 0.0,
+    "average_fps": 0.0,
+    "average_quality": 0.0
+  },
+  "cameras": {
+    "ibrahim": {
+      "camera_id": "ibrahim",
+      "camera_name": "mobile",
+      "source": "rtsp://10.0.2.184:8080/h264_ulaw.sdp",
+      "timestamp": "2025-12-11T12:10:21.278085",
+      "success": false,
+      "error": "Aucune frame valide reçue",
+      "properties": {
+        "frame_width": 1080.0,
+        "frame_height": 1920.0,
+        "fps": 90000.0,
+        "brightness": 0.0,
+        "contrast": 0.0,
+        "saturation": 0.0,
+        "hue": 0.0,
+        "gain": 0.0,
+        "exposure": 0.0,
+        "auto_exposure": 0.0,
+        "autofocus": 0.0
+      },
+      "frames_received": 0,
+      "test_duration": 60.16732335090637,
+      "fps": 0.0,
+      "resolution": null,
+      "connection_time": 30.09064745903015,
+      "quality_score": 0
+    }
+  },
+  "recommendations": [
+    "⚠️  Caméra ibrahim (mobile): Échec de connexion. Vérifier l'URL et les credentials."
+  ]
+}

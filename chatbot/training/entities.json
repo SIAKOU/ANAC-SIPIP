@@ -1,0 +1,67 @@
+{
+  "entities": {
+    "camera_id": {
+      "patterns": [
+        "camera[-_]?\\d+",
+        "cam[-_]?\\d+",
+        "camera\\s*\\d+"
+      ],
+      "examples": [
+        "camera-1",
+        "camera_2",
+        "cam-3"
+      ]
+    },
+    "number": {
+      "patterns": [
+        "\\b\\d+\\b"
+      ],
+      "examples": [
+        "1",
+        "10",
+        "100"
+      ]
+    },
+    "time": {
+      "patterns": [
+        "\\b\\d{1,2}:\\d{2}\\s*(am|pm)?\\b",
+        "\\b\\d{1,2}\\s*(hours?|hrs?)\\b"
+      ],
+      "examples": [
+        "10:30",
+        "2:45 pm",
+        "14:00",
+        "3 hours"
+      ]
+    },
+    "date": {
+      "patterns": [
+        "\\b\\d{1,2}[/-]\\d{1,2}[/-]\\d{2,4}\\b",
+        "\\b\\d{4}[/-]\\d{1,2}[/-]\\d{1,2}\\b"
+      ],
+      "examples": [
+        "12/25/2025",
+        "2025-12-25",
+        "25/12/25"
+      ]
+    },
+    "alert_level": {
+      "values": [
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ]
+    },
+    "object_type": {
+      "values": [
+        "person",
+        "car",
+        "truck",
+        "bus",
+        "motorcycle",
+        "bicycle"
+      ]
+    }
+  }
+}

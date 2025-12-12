@@ -1,0 +1,42 @@
+{
+  "cameras": [
+    {
+      "id": "webcam",
+      "name": "Webcam Test",
+      "type": "webcam",
+      "url": "0",
+      "location": "local",
+      "enabled": true,
+      "priority": 1,
+      "fps": 30.0,
+      "width": 640,
+      "height": 480,
+      "username": null,
+      "password": null,
+      "zones": [],
+      "roi": null,
+      "tags": [
+        "test"
+      ]
+    },
+    {
+      "id": "ibrahim",
+      "name": "mobile",
+      "type": "rtsp",
+      "url": "rtsp://10.0.2.184:8080/h264_ulaw.sdp",
+      "location": "mobile",
+      "enabled": false,
+      "priority": 99,
+      "fps": 30.0,
+      "width": 1920,
+      "height": 1080,
+      "username": "ibrahim",
+      "password": null,
+      "zones": [],
+      "roi": null,
+      "tags": [
+        "test"
+      ]
+    }
+  ]
+}
